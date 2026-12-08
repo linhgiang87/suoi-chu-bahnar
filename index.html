@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<script>window.onerror=function(m,u,l,c){var t='App gặp lỗi: '+m+' (dòng '+l+':'+c+'). Chụp màn hình gửi cô giáo.';var f=function(){var b=document.getElementById('errBox0');if(!b){b=document.createElement('div');b.id='errBox0';b.style.cssText='position:fixed;top:0;left:0;right:0;z-index:2000;background:#8a2a00;color:#fff;padding:10px 12px;font:14px sans-serif';document.body.appendChild(b)}b.textContent=t};if(document.body)f();else document.addEventListener('DOMContentLoaded',f)};</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suối chữ Bahnar</title>
@@ -14,11 +15,11 @@
    COLOUR forest green ground band, river teal working colour, weave red accent, warm paper panels
    TYPE Be Vietnam Pro for titles and interface, Noto Sans for Bahnar text with breve marks
    LAYOUT library: scene band with title and code, three covers in a row (stack on phone); story: picture left, text right */
-:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#0f1714);--ink:light-dark(#16231d,#e8efe9);--mute:light-dark(#55665d,#a9b9b0);--forest:light-dark(#1d4a35,#163a2a);--river:light-dark(#17766f,#2a9c93);--red:light-dark(#a8281f,#ef6a5e);--panel:light-dark(#f2efe6,#17221d);--line:light-dark(#dcd6c6,#2b3a33)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fbfaf6;--ink:#16231d;--mute:#55665d;--forest:#1d4a35;--river:#17766f;--red:#a8281f;--panel:#f2efe6;--line:#dcd6c6}
+
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:hidden}
 img{max-width:100%;display:block}
 .bah{font-family:"Noto Sans","Be Vietnam Pro",sans-serif}
 .weave{height:10px;background:repeating-linear-gradient(90deg,#111 0 10px,#a8281f 10px 20px,#fff 20px 24px,#a8281f 24px 34px,#111 34px 44px)}
@@ -41,8 +42,8 @@ input,select{font:16px "Be Vietnam Pro",sans-serif;padding:10px 12px;border:1px 
 .book .bd{padding:14px 16px 16px;display:grid;gap:6px}
 .book h2{font-size:21px;line-height:1.2;margin:0}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 9px;border-radius:99px;width:max-content}
-.tag.ok{background:color-mix(in srgb,var(--river) 18%,transparent);color:var(--river)}
-.tag.wait{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.tag.ok{background:#d6ebe8;background:color-mix(in srgb,var(--river) 18%,transparent);color:var(--river)}
+.tag.wait{background:#f6dcd8;background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
 .bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--river)}
 .book:hover{border-color:var(--river)}
 .btn{font:600 15px "Be Vietnam Pro",sans-serif;min-height:44px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
@@ -65,18 +66,18 @@ nav button[aria-selected=true]{color:var(--ink);border-color:var(--red)}
 .pno{color:var(--mute);font-size:14px}
 .btxt{font-size:20px;line-height:1.6;margin:8px 0}
 .w{cursor:pointer;border-radius:4px;padding:0 1px}
-.w:hover{background:color-mix(in srgb,var(--river) 18%,transparent)}
-.w.mark{background:color-mix(in srgb,var(--red) 22%,transparent)}
+.w:hover{background:#d6ebe8;background:color-mix(in srgb,var(--river) 18%,transparent)}
+.w.mark{background:#f6dcd8;background:color-mix(in srgb,var(--red) 22%,transparent)}
 .vtxt{color:var(--mute);border-left:3px solid var(--river);padding-left:12px}
 .vtxt.main{color:var(--ink);font-size:18px}
 .hint{font-size:14px;color:var(--mute)}
-.notice{background:color-mix(in srgb,var(--red) 10%,var(--bg));border:1px solid color-mix(in srgb,var(--red) 35%,transparent);border-radius:10px;padding:10px 14px;font-size:15px;margin:8px 0}
+.notice{background:#f6dcd8;background:color-mix(in srgb,var(--red) 10%,var(--bg));border:1px solid #e6b8b2;border:1px solid color-mix(in srgb,var(--red) 35%,transparent);border-radius:10px;padding:10px 14px;font-size:15px;margin:8px 0}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
 .q{font-size:21px;line-height:1.5;margin:6px 0 14px}
 .opts{display:grid;gap:10px}
 .opt{text-align:left;font:16px/1.45 "Be Vietnam Pro",sans-serif;padding:12px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:48px}
-.opt.ok{border-color:var(--river);background:color-mix(in srgb,var(--river) 16%,var(--bg))}
-.opt.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,var(--bg))}
+.opt.ok{border-color:var(--river);background:#d6ebe8;background:color-mix(in srgb,var(--river) 16%,var(--bg))}
+.opt.no{border-color:var(--red);background:#f6dcd8;background:color-mix(in srgb,var(--red) 12%,var(--bg))}
 .chips{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;padding:8px;border:1px dashed var(--line);border-radius:8px;margin:8px 0}
 .chip{font:17px "Noto Sans",sans-serif;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
 .fb{min-height:1.6em;font-weight:600;margin:10px 0}.fb.ok{color:var(--river)}.fb.no{color:var(--red)}
@@ -181,112 +182,406 @@ th{font-weight:600;color:var(--mute)}
  </div>
 </div>
 <div class="dlg" id="dlg" role="dialog"><b class="bah" id="dW"></b><p class="hint" style="margin:6px 0">Ghi nghĩa em biết, hoặc để trống và hỏi ông bà sau.</p><input id="dMean" style="width:100%" placeholder="Nghĩa tiếng Việt"><div class="row" style="margin-top:10px"><button class="btn pri" id="dSave">Ghi vào sổ</button><button class="btn" id="dClose">Đóng</button></div></div>
-<script>
-{
-const STORIES=[{"id": "t1", "no": 1, "title": "Tiếng nói của mẹ", "cover": "s9", "pages": [{"page": 1, "chapter": "CHƯƠNG 1. CÔ GÁI Ở KHU NỘI TRÚ", "vi": ["Bia Lin học lớp 10, ở khu nội trú của trường. Ở trường, cô nói tiếng Việt từ sáng đến tối. Cuối tuần về làng, mẹ gọi cô bằng tiếng Bahnar, Lin lại trả lời bằng tiếng Việt."]}, {"page": 2, "vi": ["Bà nội đã già, mắt mờ, chỉ nói tiếng Bahnar. Mỗi tối bên bếp lửa, bà kể chuyện ngày xưa. Lin nghe hiểu, nhưng có nhiều từ cũ cô chưa nghe bao giờ."]}, {"page": 3, "vi": ["Một tối, bà hỏi: “Lin ơi, con còn nhớ bài hát ru mẹ con hát ngày con còn nhỏ không?” Lin lắc đầu. Bà im lặng nhìn ngọn lửa rất lâu."]}, {"page": 4, "chapter": "CHƯƠNG 2. CUỐN VỞ TRONG CHIẾC GÙI CŨ", "vi": ["Trong chiếc gùi cũ, Lin tìm thấy cuốn vở mẹ dùng hồi đi học. Ở trang cuối, mẹ chép lời ru bằng chữ Bahnar. Lin đọc từng chữ, vấp mãi ở những dấu lạ."]}, {"page": 5, "vi": ["Trở lại trường, Lin hỏi cô giáo Ngữ văn. Cô chỉ cho Lin cách đọc từng âm, từng dấu. Tối nào ở khu nội trú, Lin cũng tập đọc lời ru và ghi từ chưa biết vào sổ."]}, {"page": 6, "chapter": "CHƯƠNG 3. LỜI RU TRỞ VỀ", "vi": ["Cuối tuần, Lin ngồi bên bà, đọc chậm từng câu. Bà nhắm mắt, môi mấp máy hát theo. Đến chỗ Lin đọc sai, bà sửa lại rồi cười."]}, {"page": 7, "vi": ["Mẹ đi rẫy về, đứng lặng ở cửa nghe. Mẹ nói: “Lời ru này bà dạy mẹ. Giờ con đọc lại cho bà nghe.”"]}, {"page": 8, "vi": ["Ở trường, mỗi tuần Lin dán một từ Bahnar lên bảng tin. Các bạn Bahnar bắt đầu hỏi nhau nghĩa. Lin nghĩ: tiếng nói của mẹ còn mãi khi còn người nói, còn người đọc."]}]}, {"id": "t2", "no": 2, "title": "Tiếng chiêng trên đỉnh núi", "cover": "s17c", "pages": [{"page": 1, "chapter": "CHƯƠNG 1. CHÀNG TRAI ĐEO TAI NGHE", "vi": ["Dăm Prăk học lớp 11. Lúc nào cậu cũng đeo tai nghe, nghe nhạc trên điện thoại, cả khi đi lên rẫy cùng ông."]}, {"page": 2, "vi": ["Ông nội Prăk là người đánh chiêng giỏi nhất làng. Mùa lúa mới sắp đến, ông gọi thanh niên lên nhà rông tập chiêng. Prăk bảo ông: “Cháu bận học.”"]}, {"page": 3, "vi": ["Ông không giận, chỉ nói: “Mỗi chiếc chiêng có một tiếng riêng. Đánh một mình thì chỉ là tiếng kêu. Đánh cùng nhau mới thành bài.”"]}, {"page": 4, "chapter": "CHƯƠNG 2. ĐÊM TẬP Ở NHÀ RÔNG", "vi": ["Prăk đi theo cho ông vui. Cậu đứng ngoài, nhìn các anh lớn đánh chiêng, nghe người già hát những câu cậu chỉ hiểu một nửa."]}, {"page": 5, "vi": ["Đêm trước lễ, một anh trong đội chiêng bị sốt. Ông nhìn Prăk: “Cháu đã nghe đủ rồi. Cầm chiêng đi.”"]}, {"page": 6, "vi": ["Lần đầu, Prăk đánh lệch nhịp. Ông không mắng, chỉ đánh chậm lại để cậu theo kịp. Đến lượt thứ ba, tiếng chiêng của cậu đã hòa vào cả đội."]}, {"page": 7, "chapter": "CHƯƠNG 3. MÙA LÚA MỚI", "vi": ["Đêm lễ, tiếng chiêng vang lên tận đỉnh núi. Người già hát lời chúc bằng tiếng Bahnar. Prăk xin ông đọc chậm từng câu để cậu chép ra giấy."]}, {"page": 8, "vi": ["Sau mùa lễ, Prăk vẫn nghe nhạc trên điện thoại, nhưng trong máy có thêm một thư mục: tiếng chiêng của làng và lời hát ông đọc. Cậu hiểu: mỗi người giữ một tiếng thì cả làng mới thành bài."]}]}, {"id": "t3", "no": 3, "title": "Dăm 'Dăk và lời thề với dòng suối", "cover": "s22", "pages": [{"page": 1, "img": "s3", "vi": ["Ngày xưa, xưa lắm, có một ngôi làng Bahnar nằm bên dòng suối lớn. Nước suối trong như mắt nai, cá nhiều như sao trời. Cả làng gọi dòng suối ấy là mẹ."], "bah": ["Chăl xơ̆ki xơ̆kach, 'dei mĭnh pôm pơlei 'de kon Bahnar oei jĭh thong 'dak tih. 'Dak thong mă ei hlăng 'lơ̆ng thoi găr măt jĭl. 'De kon pơlei krao thong 'dak ei jĭ mĕ."], "chapter": "CHƯƠNG 1. NGÔI LÀNG BÊN SUỐI MẸ"}, {"page": 2, "img": "s4", "vi": ["Dưới chân làng, suối chia thành nhiều khúc. Có khúc nước nông cho trẻ con tắm. Có khúc nước chảy xiết cho đàn ông đặt rọ. Và có một vực sâu, nước xanh thẫm như lá non, gọi là vực 'Dăk Krông. Người già bảo, vực ấy là nơi Mẹ Suối ngủ. Cá mẹ về đó đẻ trứng, cá con lớn lên rồi mới bơi ra khắp các khúc suối."], "bah": ["Ah jĭ jơ̆ng pơlei, thong ro klah jing lơ hơnglah. 'Dei hơnglah 'dak 'dơng wă 'de haioh gơh hŭm 'nhao dŭh 'dei hơnglah 'dak ro kơdrăih wă 'de gơh 'năk ka. Mă loi 'dei mĭnh tơnŏk 'dak jrŭ, nhơk thoi hla pơda, 'de anăn mơnoh jĭ tơnŏk 'Dăk Krông. 'De kră khan tơnŏk 'dak mơnoh jĭ anih Yang tep.Ka glơi wĭh tơnŏh wă chĕh, ka kon tih iă gô glơi hnha tơ hơnglah thong 'dak anai."]}, {"page": 3, "img": "s5", "vi": ["Già làng Bok Pơih đã sống qua sáu mươi mùa rẫy. Tóc ông trắng như mây buổi sáng, giọng ông trầm như tiếng chiêng cái. Mỗi tối ở nhà rông, ông thường nhắc:", "“Cá trong suối không phải của riêng ai. Cá là của người hôm nay và của con cháu ngày mai. Lấy cá thì lấy cá lớn, chừa cá nhỏ. Mùa cá đẻ thì đừng xuống vực 'Dăk Krông.”"], "bah": ["Kră pơlei - Bok Pơih xang erih găn hloh tơdrâu jĭt pơyan 'de kăt 'ba. Xơ̆k bok kok thoi hơmơl pơgê hrô̆ih, bơr bok tơnơ̆m thoi chêng. Rĭm măng , ah jĭ hnam rông, bok pơma tơbăt:", "\" Ka lơ̆m thong 'dak kơxĭ tơmam phara kơdih kơ bu. Ka jĭ tơmam ăn 'de kon pơlei năr âu duh jĭ tơmam ăn kơ 'de kon xâu xe ning mônh. Tăng hơnhuơ̆l noh thei rôp ka tĭh, tơ'nglaĭh ka kon. Khei ka chĕh nĕ kơ jur tơ tơnŏk 'Dăk Krông"]}, {"page": 4, "img": "s6", "vi": ["Trong làng có chàng Dăm 'Dăk, mười tám mùa rẫy. Chàng chạy nhanh hơn con nai, lặn lâu hơn con rái cá. Chàng ném lưới một lần thì được cá đầy một gùi. Con gái đi lấy nước hay đứng lại nhìn chàng lội suối, rồi mỉm cười. Nhưng Dăm 'Dăk có một tật: chàng hay khoe. Bắt được con cá to, chàng giơ lên cao cho cả bến nước thấy. Gặp ai cũng kể hôm nay được bao nhiêu gùi."], "bah": ["Lơ̆m pơlei 'dei Dăm 'Dăk, mĭnh jĭt hngiam xơnăm. Hăp kơdâu hmĕnh yôh kơ jĭl, môch 'dak 'dunh yôh kơ ka. Mĭnh 'măng hăp tơnglaih xơnhoăl 'dei mĭnh jop ka, 'de adruh bô̆k wăk 'dăk bôh hăp xara dơ̆ng năng klaih yôp nă. Chŏng mă̆ Dam 'Dăk ga xô̆ yôl pơra kơ'de hagâm hăp tơnglaih xơnhoăl 'dei ka lơ. Rôp 'dei ka tih, hăp yơl kơjung ăn 'dĭ 'dăng 'de 'bôh. Jrâm bu duh pơra năr âu 'dei dôm jop ka."], "chapter": "CHƯƠNG 2. CHÀNG TRAI CHẠY NHANH HƠN CON NAI"}, {"page": 5, "img": "s7", "vi": ["Người không chịu được việc đó nhất là Dăm Rơh. Dăm Rơh khỏe và chịu khó, nhưng bắt cá bao giờ cũng thua Dăm 'Dăk một chút. Một chút ấy cứ lớn dần trong lòng, như hòn đá nhỏ trong gùi đi xa càng thấy nặng."], "bah": ["Dăm Rơh kơtơng thoi noh ưh kơlăp. Dăm Rơh pran păng pơ'nam, chŏng rôp ka layơ dŭh drŭh yôh kơ Dăm 'Dăk. Tơdrong iĕ iĕn ei rai tih lơ̆m bơnôh lelăi thoi tơmo hu lơ̆m jop pŭ rai 'dunh rai mơn hngăm."]}, {"page": 6, "img": "s8", "vi": ["Cả hai chàng đều để ý Bia H'Lan, cô gái có giọng hát trong như tiếng nước chảy. Cô không nói mình thích ai, chỉ chỉ tay ra dòng suối.", "Bia H'Lan: “Người nào biết thương suối thì biết thương người.”"], "bah": ["Bu duh lĕ bre hăp xara hưch kơ Bia H'Lan, yă adruh 'dei bơr hri thoi 'dak ro, Bia H'Lan kơ 'dei pơră hăp hưch kơ bu, pôm khan:", "Bia H'Lan: \"Bok mă yơ 'dei 'don manat kơ thong 'dak bok mơnoh gô wao manat kơ 'de anai\""]}, {"page": 7, "img": "s9", "vi": ["Dăm 'Dăk lại hiểu theo cách của mình: thương người là lấy được nhiều cá nhất. Ở nhà, mẹ chàng vừa dệt vải vừa nhắc nhở.", "Yă Hlum: “Con ơi, cha con ngày xưa cũng bắt cá giỏi, nhưng chưa bao giờ khoe. Cá biết xấu hổ thay cho người hay khoe đấy.”"], "bah": ["Dăm 'Dăk păng thoi ei, hăp wao kiơ̆ 'don kơdih. Hăp tơchĕng: Mannat kơ 'de jĭ rôp 'dei ka mă lơ nhăk wih ăn kơ pơlei. Ah hnam, mĕ Dăm 'Dăk jĭ yă Hlum, klo hăp lôch dơ̆ng Dăm 'Dơk oei tep lơ̆m jŏp hăp. Hăp khan lĕ:", "Yă Hlum: \" Ơ dăm! Bă e xơ̆ki rôp ka rơgei, chŏng bă e kơlah chă yôl pơra kơ'de. Ka dŭh lĕ kơdơ̆ tang kơ bơngai chă yôl pơra noh dăm\""]}, {"page": 8, "img": "s10", "vi": ["Năm ấy mùa khô đến sớm. Suối co lại, lộ ra những tảng đá trắng như xương trâu, cá dồn cả về vực Đăk Krông. Một buổi chiều, có gã buôn lạ theo đường mòn vào làng."], "bah": ["Xơnăm mă ei, khei phang pơtơm hrô̆ih. Thong 'dak hrơ̆, tơmo kok lĕch prêl pral thoi kơtiêng kơpô. Ka akŏm glơi wĭh tơ tơnŏk Đăk Krông. Mĭnh kơxơ̆ ei, 'dei bơngai dơ̆ng anih anai bô̆k kiơ̆ trong chôr hnha tơ pơlei."], "chapter": "CHƯƠNG 3. MÙA KHÔ VÀ GÃ BUÔN CÁ"}, {"page": 9, "img": "s11", "vi": ["Gã buôn đợi đám đông về hết mới lại gần Dăm 'Dăk, mở ra một gói bột trắng mùi hắc.", "Gã buôn: “Chỉ cần rắc một nắm xuống vực sâu, sáng mai cá tự nổi lên. Ta sẽ mua hết và trả cho chàng hai cái nồi đồng, thêm một chuỗi cườm xanh.”", "Dăm 'Dăk: “Vực Đăk Krông là vực cá đẻ. Già làng không cho xuống mùa này.”", "Gã buôn: “Già làng thì biết gì. Chàng không làm thì người khác làm.”"], "bah": ["Hăp gô bôl kơdrâm wih, hăp hnha jĕ, Dăm 'Dăk, ăn kơ Dăm 'Dăk tơ pung kok 'mâu mê̆.", "Bơngai pơdro: \" Dăm ơi! Bĕ dăm jai tŏxĕt tơpung mă âu tơ 'dak, tơning kơnh ka gô 'dông kơdih. Ĭnh gô chonh 'dĭ, ĭnh gô tơwih wăl kơ dăm bar tŏ gŏ kăng, atăm mĭnh roh anam.", "Dăm 'Dăk: \"Tơnŏk 'Dăk Krông jĭ tơnŏk ka chĕh. Kră̆ pơlei ưh kơ lơh phep rôp ka lơ̆m pơyan âu\"", "Bơngai pơdro: Kră pơlei lĕ kiơ nơh. Dăm kuă pơm noh de anai duh pơm"]}, {"page": 10, "img": "s12", "vi": ["Nghĩ đến nồi đồng cho mẹ, chuỗi cườm cho Bia H'Lan, Dăm 'Dăk cầm lấy gói bột. Tối ấy, ở máng nước đầu làng, Bia H'Lan gặp chàng đi ngược về phía suối.", "Bia H'Lan: “Anh đi đâu giờ này? Trăng đã rọi, đường xuống vực trơn lắm.”", "Dăm 'Dăk: “Anh đi đặt rọ. (Lần đầu tiên chàng nói dối cô.)”"], "bah": ["Tơchĕng truh gŏ kăng ăn kơ mĕ, roh anam ăn Bia H'Lan, Dăm 'Dăk iŏk tơpung mă ei. Kơ măng mơnoh, ah hơdrơ̆m, Bia H'Lan jrơ̆m Dăm 'Dăk bô̆k tơ thong 'dak.", "Bia H'Lan: E bô̆k tơ yơ jơ dang ei? Măt khei xang chră, trong bô̆k tơ thong tơblơr jat.", "Dăm 'Dăk: Inh bô̆k 'năk ka. (Măng mă gơgơl hăp pơma hơlĕnh kơ Bia H'Lan)"]}, {"page": 11, "img": "s25", "vi": ["Sáng ra, cá to, cá nhỏ, cá mẹ đều nổi trắng mặt vực. Chàng chưa bao giờ bắt được nhiều cá như thế, nhưng cũng chưa bao giờ thấy lòng mình lạnh như thế.", "Gã buôn: “Cá nhỏ không ra tiền. Chàng để đó mà cho chim.”"], "bah": ["Pơ gê, ka tĭh, ka iĕ, ka yŏng 'dô̆ng kơ pal 'dak. Dăm 'Dăk tam lah 'bôh ka lơ thoi noh chŏng hăp duh tam lah mơn bơnôh hăp tơngĕt thoi ei.", "Bơngai pơdro: Ka iĕ ưh kơ lĕch ên, E 'me ăn kơ xem 'dĕch."], "chapter": "CHƯƠNG 4. BUỔI SÁNG SUỐI KHÓC"}, {"page": 12, "img": "s26b", "vi": ["Gã buôn lấy cá to rồi đi ngay. Ngày thứ hai, cá chết rữa ra, ruồi bay thành đám. Ngày thứ ba, suối bốc mùi, nước đầu làng không còn trong. Trẻ con uống vào, đứa nôn, đứa đau bụng."], "bah": ["Bơngai pơdro ŏk ka tĭh klaih jăk hloi kơtă. Năr mă bar, ka lôch buk, roi par lơ ko pal thong 'dak. Năr mă pêng, 'dak thong 'mâu ôm,'dak hơdrơ̆m pơlei pă 'dei hlăng 'long. 'De haioh et 'dak hơdrơ̆m, 'dei bơngai hăk, 'dei bơngai jĭ klak."]}, {"page": 13, "img": "s26a", "vi": ["Đêm thứ ba, em trai Dăm Dơk lên cơn sốt. Yă Hlum thấy bát nước có mùi lạ, bảo Dăm 'Dăk chạy lên khe núi lấy nước sạch. Chàng chạy trong đêm, ngã không biết bao nhiêu lần.", "Dăm’Dơk: “Anh 'Dăk ơi… em khát…”"], "bah": ["Kơ măng năr pêng, oh Dăm 'Dăk jĭ Dăm 'Dơk pơlŏ. Yă Hlưm tŏng pơnhan 'dak, 'dăk lơ̆m pơnhan 'mâu hơyuh pha pha yă thei dăm 'Dăk bô̆k wăk 'dak xơgaih tơ kông kơnhư̆, Dăm 'Dăk kơdâu lơ̆m măng, pơ̆k pălĕ dôm 'măng, pơham lĕch krưp ah kŭl tăng hăp.", "Dăm 'Dơk: \" Nhŏng 'Dăk ơi …..oh hăl kơ 'dak\""]}, {"page": 14, "img": "s26b", "vi": ["Lúc chàng về, Bia H’ Lan đã ngồi bên bếp lửa nhà chàng. Cô mang lá ổi non và rễ cây bà ngoại dặn, nấu nước cho Đăm Đơk uống. Cô không hỏi gì. Nhưng khi cô ngẩng lên nhìn Đăm Đăk, chàng biết cô đã hiểu. Sáng hôm sau, già làng Bok Pơih cho đánh trống gọi cả làng đến nhà rông."], "bah": ["Dăm 'Dăk wĭh truh hnam, Bia H'Lan xang oei ah jĭ tơnuh ŭnh lơ̆m hnam 'de hăp. Bia H'Lan chĕp hla ôi pơda păng rơ̆h 'long, yă hăp tơtă, pai 'dak ăn Dăm 'Dơk et. Bia H'Lan kơ'dei apĭnh mah mĭnh nơr, chŏng Bia H'Lan 'ngoi năng Dăm 'Dăk, Dăm 'Dăk wao Bia H'Lan xang lĕ tôm tơdrong.", "Pơgê năr dơ̆ng rŏng, Kră pơlei jĭ Bok Pơih thei 'de tôh xơgơr, krao 'dĭ 'dăng kon pơlei hnha tơ hnam rông."]}, {"page": 15, "img": "s27", "vi": ["Nhà rông đông như ngày lễ, nhưng không ai cười. Bok Pơih giơ con cá non chết khô trước ánh lửa.", "Bok Pơih: “Cá này chưa kịp lớn, chưa kịp đẻ. Nó chết vì một thứ đắng ai đó đổ vào bụng Mẹ Suối. Ai đã làm việc này?”"], "bah": ["Jĭ hnam rông, bơngai kơdrâm thoi năr 'de ngôi xô̆, tơ̆ng mă kơ'dei bu mơn xô̆, kơ'dei bu nă kơ bu. Bok Pơih chĕp mĭnh pôm ka kon xang lôch kro, yơ̆l tơngir tôm bôl, ang ŭnh chră̆ 'bô̆h tơdah", "'Bok Pơih: \" Ka mă âu tam hơmau wă tĭh, tam hơmau wă kon, ka mă âu lôch yor 'dei 'de xang ŭk pơgang tăng lơ̆m klak Mĕ thong 'dak. Bu xang pơm tơdrong mă âu?"], "chapter": "CHƯƠNG 5. NGỌN LỬA NHÀ RÔNG PHÁN XỬ"}, {"page": 16, "img": "s5", "vi": ["Dăm Rơh đứng dậy nói:", "Dăm Rơh: “Tôi thấy gã buôn cá đưa gói bột cho Dăm 'Dăk. Gã cũng mời tôi, nhưng tôi không lấy.", "Cả nhà rông ồn lên như tổ ong bị vỡ. Có người đòi bắt Dăm 'Dăk nộp ba con trâu. Có người đòi đuổi chàng ra khỏi làng. Yă Hlum ôm mặt khóc, vì nhà bà không có nổi một con trâu."], "bah": ["Dăm Rơh iung, tơl lĕ:", "Dăm Rơh: \"Ĭnh xang 'bô̆k bơngai pơdro ăn mĭnh hơnŭng tơpung kơ Dăm 'Dăk. Bok mă noh duh tơkơi ĭnh chŏng mă ĭnh kŭa iŏk\"", "De lơ̆m hnam rông pơma rơ ông thoi tơ pu hơmŭch pơchăh. 'Dei 'de thei rôp Dăm 'Dăk 'mong pêng tŏ kơpô. 'dei 'de thei pơpŭh Dăm 'Dăk lĕch dơ̆ng pơlei. Yă Hlum kŭnh măt, nhâm ơ̆h, kơlih hnam yă̆ ưh kơ'dei mah mĭnh pôm kơpô."]}, {"page": 17, "img": "s16", "vi": ["Dăm 'Dăk có thể đổ lỗi cho người khác. Nhưng chàng nhớ đôi mắt em trai, nhớ những con cá non nổi trên mặt nước.", "Dăm 'Dăk: “Là tôi. Tôi tham hai cái nồi đồng. Tôi muốn cả làng nhìn tôi gánh cá về. Tôi đã làm hại suối.”"], "bah": ["Dăm 'Dăk gơh tơpŭ kơ 'de chŏng hăp băt truh găr măt oh hăp pang tôm kon ka 'dông tơ kơpal'dak, hâp khan.", "Dăm 'Dăk: \"Jĭ ĭnh\" Ĭnh ham bar tŏ gŏ kăng. Ĭnh wă pơlei bơ̆n bô̆nh ĭnh tung ka wĭh. Jĭ ĭnh xang pơm 'mê̆ kơ thong 'dak\""]}, {"page": 18, "img": "s27", "vi": ["Nhà rông lặng đi. Bok Pơih nhìn chàng rất lâu rồi nói:", "Bok Pơih: Con dám nói thật, đó là việc của người còn biết xấu hổ. Nhưng lời nói thật không làm cá sống lại., con phải trả bằng đôi tay của con.", "Bok Pơih: “Còn chúng ta đã ăn cá mà không ai hỏi cá từ đâu ra. Lỗi này cả làng cùng mang một phần.”"], "bah": ["'De lơ̆m hnam rông thĕng bơr. Bok Pơih xrê năng Dăm 'Dăk 'dunh, klaih pơma:", "Bok Pơih: \"E xang khĭn pơma tơpăt, e lĕ mơn kơdơ̆ kơ dôm tơdrong e xang pơm. e thei tơwih păng kơpang ti e\"", "'Bok Pơih: \"Gah bơ̆n, bơ̆n xang xa ka ah năr mă gơgơ̆l mă ưh kơ'dei bu chă apĭnh ka dơ̆ng yơ. Yoch mă âu 'dĭ 'dăng bơ̆n pŭ\""]}, {"page": 19, "img": "s13", "vi": ["Tối ấy, Dăm Rơh ngồi một mình ở bến nước. Chàng không vui như mình tưởng. Nếu gã buôn gặp chàng trước, có khi người đứng giữa nhà rông hôm nay đã là chàng."], "bah": ["Măng ei, Dăm Rơh oei mĭnh 'nu ah jĭh thong. Hăp ưh kơ'dei mơn xô̆ thoi hăp xang tơchĕng adroi kơ noh. Hăp lĕ, tơ̆ng bơngai pơdro chă hăp gơgơ̆l, bơngai mă oei tơ anê̆ hnam rông ăn 'de tơlang năr âu jĭ hăp."]}, {"page": 20, "img": "s14", "vi": ["Trong mơ, chàng thấy mình đứng bên vực Đăk Krông và chàng thấy một người đàn bà ôm một đám cá con đã chết khóc nức nở.", "Mẹ Suối: “Con ơi, ta nuôi làng con từ khi ông bà con còn bé. Ta cho con cá khi con đói, cho con nước khi con khát. Sao con lại đổ thuốc đắng vào bụng ta?”", "Dăm 'Dăk: “Mẹ Suối ơi, con biết lỗi rồi. Con phải làm gì để Mẹ hết khóc?”"], "bah": ["Lơ̆m hơpo, Dăm 'Dăk oei ah tơnŏk 'Dăk Krông, hăp 'bôh mĭnh 'nu yă druh kuar kơdih tơ puơ̆l ka, nhâm ơh ol.", "Mĕ thong 'dak: \"Kon ơi! Kon ơi! Iĕm pơngot ĭnh ăn ka, iĕm hăl kơ 'dak ĭnh ăn 'dak hlăng 'lơ̆ng. Khan e ŭk pơgang tăng lơ̆m klak ĭnh?", "Dăm 'Dăk: ' Mĕ thong 'dak ơi! ĭnh lĕ yoch ĭnh bŏih. Ĭnh thei pơm kiơ wă mĕ pă 'dei nhâm?"], "chapter": "CHƯƠNG 6. MẸ SUỐI HIỆN VỀ"}, {"page": 21, "img": "s15", "vi": ["Mẹ Suối đặt vào tay chàng một hòn đá tròn, một hạt giống và một con cá nhỏ còn sống.", "Mẹ Suối: “Đá để xếp nhà cho cá đẻ, hạt để trồng bóng mát cho nước khỏi cạn, cá con để con nhớ. Ba mùa rẫy con chăm, ta sẽ hát lại.”", "Chàng tỉnh dậy: ngoài trời mưa đầu mùa đang rơi, em trai đã hết sốt."], "bah": ["Yă drăkăn ăn Dăm 'Dăk. tơmo wĭl, hơdrĕch 'long, pang mĭnh pôm ka iĕ oei hơrih.", "Mĕ thong 'dak: \"Tơmo wă rơtăp jing par ăn ka chĕh, hơdrĕch 'long mă âu athei pơtăm wă 'dei yưp kuă 'dak hrơ̆, ka mă âu gô tơbăt kơ kon lĕ rĭm pơyan hăp gô tĭh iă tŏxĕt, kon gô rong ka mă âu pêng xơnăm, kơnh ĭnh gô hri hơdrăp\"", "Dăm 'Dăk kơdrăt, tơlăng dơ̆ng tep. Tơ hơgah 'mi pơtơm khei oei ruih, Dăm '.Dơk xang klaih pơlo"]}, {"page": 22, "img": "s28", "vi": ["Sáng ra, chàng mang hai nồi đồng và chuỗi cườm đến nhà rông, kể lại giấc mơ, xin ba mùa rẫy để trả lại cá cho suối.", "Dăm 'Dăk: “Thưa ông, những thứ này là giá của cá con dã bán. Con không dám giữ.”", "Bok Pơih: “Đá để làm vực, cây để giữ bờ, cá con để nuôi lại suối. Con đã nghe được tiếng của Mẹ Suối rồi đấy.”"], "bah": ["Pơ gê hroih, Dăm 'Dăk nhăk gŏ kăng pang roh anam hnha tơ hnam rông pơra kơ Bok Pơih dôm tơdrong hăp xang hơ po 'bôh, pang apinh 'Bok Pơih ăn hăp pêng xơnăm w ă tơ wih ka kơ thong 'dak .", "Dăm 'Dăk: \"Ơ bok! Dôm tơmam mă âu jĭ ĭnh xang tĕch ka jing gơh 'dei. Ĭnh bĭ khĭn chĕp.", "'Bok Pơih: \"Tơmo wă bơ̆ hơ̆ng, 'long wă răk jĭh pŏy, ka kon wă rong thong 'dak. E xang kơtơ̆ng bơr Mĕ thong 'dak boih noh\""]}, {"page": 23, "img": "s17", "vi": ["Làng làm lễ xin lỗi Mẹ Suối. Người già quỳ gối, người trẻ đánh chiêng. Dăm 'Dăk quỳ hàng đầu, tay cầm bó lúa."], "bah": ["Pơlei xoi apinh nĕ jô̆ Mĕ thong 'dak. 'De kr ă̆ kŭl tang, 'de hiaoh tôh chêng, Dăm 'Dăk duh kul tang ah ngir trong pang dhĕp rah hơ chô̆'ba."], "chapter": "CHƯƠNG 7. BA MÙA TRẢ NỢ CHO SUỐI"}, {"page": 24, "img": "s18", "vi": ["Mùa thứ nhất, chàng vớt cá chết, vần đá xếp thành vòng dưới đáy vực cho cá mẹ đẻ. Ngày thứ năm, em 'Dơk theo ôm đá nhỏ. Ngày thứ mười, Dăm Rơh xuống vác tảng đá to nhất.", "Dăm 'Dăk: “Sao cậu lại đến?”", "Dăm Rơh: “Gã buôn cũng đã mời tôi. Tôi không lấy, nhưng tôi không nói với già làng trước đêm đó. Nếu tôi nói sớm hơn, suối đã không khóc.”"], "bah": ["Pơyan mă gơgơ̆l, hăp tŏng pơdĭ ka lôch, hăp iŏk tơmo dơ̆ng anih kơ'dei 'dak, rơtăp jing tơwĭl kơnơ̆m thong 'dak, wă ka yŏng gơh 'dei anih chĕh. Truh năr mă pơ'dăm Dăm 'Dơ̆k hnha gŭm hăp, năr mă mĭnh jĭt Dăm Rơh jur tung tơ mo pang hăp.", "Dăm 'Dăk: Khan e hnha tơ âu?", "Dăm Rơh: \"Kơlih bơngai pơdro duh xang tơkơi ĭnh\" \"Ĭnh kơ'dei iŏk, Kơ măng mơnoh, Ĭnh xang kơ 'dei pơră kơ kră pơlei lĕ. Tơ̆ng ĭnh pơră mă hrô̆ih iă, thong 'dak xang kơ'dei nhâm\""]}, {"page": 25, "img": "s19", "vi": ["Mùa thứ hai, hai chàng lên rừng đào cây con: sung, vối, tre gai, trồng dọc hai bờ vực. Các cô gái gánh nước tưới cây, cả những người từng đòi đuổi Dăm 'Dăk cũng xuống giúp."], "bah": ["Pơyan mă bar, bar 'nu bre tŏk tơ kông xir 'long iĕ: 'long hra,'long kram, tôm kơ 'long mă 'de kră ră khan rơh gơh gơ̆t tĕh kơjăp, 'de adruh lơ̆m pơlei wăk 'dak chrŭih rĭm kơxơ̆. Khul mă wă pơpŭh Dăm 'Dăk xơ̆ dang ei dŭh chĕp nhik hoang tơgŭm."]}, {"page": 26, "img": "s20", "vi": ["Mùa thứ ba, nước trong vực xanh trở lại. Một buổi sáng, Dăm 'Dơk chạy về nhà, giọng run run:", "Dăm 'Dơk: “Anh 'Dăk ơi, có cá con! Cá con đông như kiến ở vòng đá của anh!”", "Dăm 'Dăk vội vàng chạy xuống. Dưới làn nước trong, hàng trăm con cá nhỏ lấp lánh như hạt cườm. Chàng ngồi xuống bờ, lặng im nhìn, không dám thở mạnh."], "bah": ["Pơyan mă pêng, thong 'dak hơblih. 'Dăk hlăng nhơk thoi xơ̆ki. Mĭnh pơgê, Dam 'Dơk kơdâu wĭh tơhnam, bơr tơtơ̆ rah:", "Dăm 'Dơk: Nhŏng 'Dak ơi! 'Dei kon ka iĕ lơ thoi hmôch jĭ tơmo mă nhŏng xang bơ̆ par to\"", "Dăm 'Dăk hơrŏh hơrây kơdâu hnha năng 'dei lơ lan kon ka iĕ hơkar ang thoi dreng mah. Dăm 'Dak tơ oei ah jĭh thong 'dak. Rơheng năng kon ka glơi, hăp kơ khĭn dui jơhngâm dĕh."]}, {"page": 27, "img": "s21a", "vi": ["Cuối mùa thứ ba, trời mưa bảy ngày bảy đêm. Nước lũ đỏ như máu trâu, Người làng thức trắng, sợ bờ suối sạt, nước tràn vào ruộng."], "bah": ["Hơtuch pơyan mă pêng, 'mi tĭh pơ̆h năr pơ̆h măng. 'Dak thong brê thoi pơham kơpô. Kon pơlei trăk plăt măng."], "chapter": "CHƯƠNG 8. TRẬN LŨ VÀ LỜI THỀ BÊN VỰC CẤM"}, {"page": 28, "img": "s21b", "vi": ["Mưa tạnh. Khúc không có cây, bờ đã lở một vệt dài. Còn hai bờ vực có cây, rễ vẫn ôm chặt đất, vòng đá và đàn cá con vẫn còn nguyên.", "Bok Pơih: “Các con thấy chưa. Cây giữ đất, đất giữ nước, nước giữ cá, cá giữ người.”", "Dăm 'Dăk: “Tôi xin thề với Mẹ Suối: mùa cá đẻ tôi không xuống vực, lưới tôi chừa cá nhỏ, tay tôi không cầm bột đắng.”"], "bah": ["'Mi prăng, jĭ hơ'nglah ko'dei 'long, hơ̆ng xang hoăng mĭnh pah. Bar pah hơ̆ng thong 'dei 'long, rơ̆h 'long gơ̆t tĕh, tĕh gơ̆t 'long, 'long gơ̆t hơ̆ng", "Bok Pơih: Iĕm 'de kon tam 'bô̆h. 'Long gâ̆t tĕh, tĕh gâ̆t 'dak, 'dak rong ka, ka rong bơngai.", "Dăm 'Dăk: \" Ĭnh tơ chơ̆t pang Mĕ thong 'dak khei ka chĕh ĭnh kơ'dei jur tơ thong 'dak, xơnhuơl ĭnh kơ'dei rôp kon ka, ti ĭnh ko'dei chĕp hơnŭng tơpung tang."]}, {"page": 29, "img": "s31", "vi": ["Làng đặt lệ mới: vực Đăk Krông là vực cấm. Mùa lúa mới năm ấy, Bia H'Lan nhận vòng đồng của Dăm 'Dăk, không cần chuỗi cườm nào..", "Bia H'Lan: “Em đã bảo rồi: người nào biết thương suối thì biết thương người.”"], "bah": ["Pơlei pơjing khôĭ juăt 'nao: Tonŏk 'Dăk Krông jĭ tonok khă. Khei 'ba 'nao xơnăm mă ei, Bia H'Lan xơng iŏk kong dơ̆ng Dăm 'Dak, ăp ưh kơ'dei roh anam mă yơ. Hăp pơma lĕ:", "Bia H'Lan: 'Bok bu băt kơ thong 'dăk bok mơnoh gô băt kơ kon bơngai\""], "proverb": {"vi": "Lấy cá như lấy nước bằng tay, đủ uống thì thôi, đừng múc cạn suối.", "bah": "Rôp ka thoi 'de tŏng 'dak păng ti, tŏng 'dăk tơgăl kơ et, nĕ kơ tŏng hrơ̆ thong 'dak"}}], "pairs": [{"spk": "Bia H'Lan", "vi": "Người nào biết thương suối thì biết thương người.", "bah": "Bok mă yơ 'dei 'don manat kơ thong 'dak bok mơnoh gô wao manat kơ 'de anai"}, {"spk": "Yă Hlum", "vi": "Con ơi, cha con ngày xưa cũng bắt cá giỏi, nhưng chưa bao giờ khoe. Cá biết xấu hổ thay cho người hay khoe đấy.", "bah": "Ơ dăm! Bă e xơ̆ki rôp ka rơgei, chŏng bă e kơlah chă yôl pơra kơ'de. Ka dŭh lĕ kơdơ̆ tang kơ bơngai chă yôl pơra noh dăm"}, {"spk": "Gã buôn", "vi": "Chỉ cần rắc một nắm xuống vực sâu, sáng mai cá tự nổi lên. Ta sẽ mua hết và trả cho chàng hai cái nồi đồng, thêm một chuỗi cườm xanh.", "bah": "Dăm ơi! Bĕ dăm jai tŏxĕt tơpung mă âu tơ 'dak, tơning kơnh ka gô 'dông kơdih. Ĭnh gô chonh 'dĭ, ĭnh gô tơwih wăl kơ dăm bar tŏ gŏ kăng, atăm mĭnh roh anam."}, {"spk": "Dăm 'Dăk", "vi": "Vực Đăk Krông là vực cá đẻ. Già làng không cho xuống mùa này.", "bah": "Tơnŏk 'Dăk Krông jĭ tơnŏk ka chĕh. Kră̆ pơlei ưh kơ lơh phep rôp ka lơ̆m pơyan âu"}, {"spk": "Gã buôn", "vi": "Già làng thì biết gì. Chàng không làm thì người khác làm.", "bah": "Kră pơlei lĕ kiơ nơh. Dăm kuă pơm noh de anai duh pơm"}, {"spk": "Bia H'Lan", "vi": "Anh đi đâu giờ này? Trăng đã rọi, đường xuống vực trơn lắm.", "bah": "E bô̆k tơ yơ jơ dang ei? Măt khei xang chră, trong bô̆k tơ thong tơblơr jat."}, {"spk": "Dăm 'Dăk", "vi": "Anh đi đặt rọ. (Lần đầu tiên chàng nói dối cô.)", "bah": "Inh bô̆k 'năk ka. (Măng mă gơgơl hăp pơma hơlĕnh kơ Bia H'Lan)"}, {"spk": "Gã buôn", "vi": "Cá nhỏ không ra tiền. Chàng để đó mà cho chim.", "bah": "Ka iĕ ưh kơ lĕch ên, E 'me ăn kơ xem 'dĕch."}, {"spk": "Dăm 'Dơk", "vi": "Anh 'Dăk ơi… em khát…", "bah": "Nhŏng 'Dăk ơi …..oh hăl kơ 'dak"}, {"spk": "Bok Pơih", "vi": "Cá này chưa kịp lớn, chưa kịp đẻ. Nó chết vì một thứ đắng ai đó đổ vào bụng Mẹ Suối. Ai đã làm việc này?", "bah": "Ka mă âu tam hơmau wă tĭh, tam hơmau wă kon, ka mă âu lôch yor 'dei 'de xang ŭk pơgang tăng lơ̆m klak Mĕ thong 'dak. Bu xang pơm tơdrong mă âu?"}, {"spk": "Dăm Rơh", "vi": "Tôi thấy gã buôn cá đưa gói bột cho Dăm 'Dăk. Gã cũng mời tôi, nhưng tôi không lấy.", "bah": "Ĭnh xang 'bô̆k bơngai pơdro ăn mĭnh hơnŭng tơpung kơ Dăm 'Dăk. Bok mă noh duh tơkơi ĭnh chŏng mă ĭnh kŭa iŏk"}, {"spk": "Dăm 'Dăk", "vi": "Là tôi. Tôi tham hai cái nồi đồng. Tôi muốn cả làng nhìn tôi gánh cá về. Tôi đã làm hại suối.", "bah": "Jĭ ĭnh\" Ĭnh ham bar tŏ gŏ kăng. Ĭnh wă pơlei bơ̆n bô̆nh ĭnh tung ka wĭh. Jĭ ĭnh xang pơm 'mê̆ kơ thong 'dak"}, {"spk": "Bok Pơih", "vi": "Con dám nói thật, đó là việc của người còn biết xấu hổ. Nhưng lời nói thật không làm cá sống lại., con phải trả bằng đôi tay của con.", "bah": "E xang khĭn pơma tơpăt, e lĕ mơn kơdơ̆ kơ dôm tơdrong e xang pơm. e thei tơwih păng kơpang ti e"}, {"spk": "Bok Pơih", "vi": "Còn chúng ta đã ăn cá mà không ai hỏi cá từ đâu ra. Lỗi này cả làng cùng mang một phần.", "bah": "Gah bơ̆n, bơ̆n xang xa ka ah năr mă gơgơ̆l mă ưh kơ'dei bu chă apĭnh ka dơ̆ng yơ. Yoch mă âu 'dĭ 'dăng bơ̆n pŭ"}, {"spk": "Mẹ Suối", "vi": "Con ơi, ta nuôi làng con từ khi ông bà con còn bé. Ta cho con cá khi con đói, cho con nước khi con khát. Sao con lại đổ thuốc đắng vào bụng ta?", "bah": "Kon ơi! Kon ơi! Iĕm pơngot ĭnh ăn ka, iĕm hăl kơ 'dak ĭnh ăn 'dak hlăng 'lơ̆ng. Khan e ŭk pơgang tăng lơ̆m klak ĭnh?"}, {"spk": "Dăm 'Dăk", "vi": "Mẹ Suối ơi, con biết lỗi rồi. Con phải làm gì để Mẹ hết khóc?", "bah": "' Mĕ thong 'dak ơi! ĭnh lĕ yoch ĭnh bŏih. Ĭnh thei pơm kiơ wă mĕ pă 'dei nhâm?"}, {"spk": "Mẹ Suối", "vi": "Đá để xếp nhà cho cá đẻ, hạt để trồng bóng mát cho nước khỏi cạn, cá con để con nhớ. Ba mùa rẫy con chăm, ta sẽ hát lại.", "bah": "Tơmo wă rơtăp jing par ăn ka chĕh, hơdrĕch 'long mă âu athei pơtăm wă 'dei yưp kuă 'dak hrơ̆, ka mă âu gô tơbăt kơ kon lĕ rĭm pơyan hăp gô tĭh iă tŏxĕt, kon gô rong ka mă âu pêng xơnăm, kơnh ĭnh gô hri hơdrăp"}, {"spk": "Dăm 'Dăk", "vi": "Thưa ông, những thứ này là giá của cá con dã bán. Con không dám giữ.", "bah": "Ơ bok! Dôm tơmam mă âu jĭ ĭnh xang tĕch ka jing gơh 'dei. Ĭnh bĭ khĭn chĕp."}, {"spk": "Bok Pơih", "vi": "Đá để làm vực, cây để giữ bờ, cá con để nuôi lại suối. Con đã nghe được tiếng của Mẹ Suối rồi đấy.", "bah": "Tơmo wă bơ̆ hơ̆ng, 'long wă răk jĭh pŏy, ka kon wă rong thong 'dak. E xang kơtơ̆ng bơr Mĕ thong 'dak boih noh"}, {"spk": "Dăm 'Dăk", "vi": "Sao cậu lại đến?", "bah": "Khan e hnha tơ âu?"}, {"spk": "Dăm Rơh", "vi": "Gã buôn cũng đã mời tôi. Tôi không lấy, nhưng tôi không nói với già làng trước đêm đó. Nếu tôi nói sớm hơn, suối đã không khóc.", "bah": "Kơlih bơngai pơdro duh xang tơkơi ĭnh\" \"Ĭnh kơ'dei iŏk, Kơ măng mơnoh, Ĭnh xang kơ 'dei pơră kơ kră pơlei lĕ. Tơ̆ng ĭnh pơră mă hrô̆ih iă, thong 'dak xang kơ'dei nhâm"}, {"spk": "Dăm ‘Dơk", "vi": "Anh 'Dăk ơi, có cá con! Cá con đông như kiến ở vòng đá của anh!", "bah": "Nhŏng 'Dak ơi! 'Dei kon ka iĕ lơ thoi hmôch jĭ tơmo mă nhŏng xang bơ̆ par to"}, {"spk": "Bok Pơih", "vi": "Các con thấy chưa. Cây giữ đất, đất giữ nước, nước giữ cá, cá giữ người.", "bah": "Iĕm 'de kon tam 'bô̆h. 'Long gâ̆t tĕh, tĕh gâ̆t 'dak, 'dak rong ka, ka rong bơngai."}, {"spk": "Dăm 'Dăk", "vi": "Tôi xin thề với Mẹ Suối: mùa cá đẻ tôi không xuống vực, lưới tôi chừa cá nhỏ, tay tôi không cầm bột đắng.", "bah": "Ĭnh tơ chơ̆t pang Mĕ thong 'dak khei ka chĕh ĭnh kơ'dei jur tơ thong 'dak, xơnhuơl ĭnh kơ'dei rôp kon ka, ti ĭnh ko'dei chĕp hơnŭng tơpung tang."}, {"spk": "Bia H'Lan", "vi": "Em đã bảo rồi: người nào biết thương suối thì biết thương người.", "bah": "'Bok bu băt kơ thong 'dăk bok mơnoh gô băt kơ kon bơngai"}], "chars": [{"vi": "Dăm 'Dăk: chàng trai bắt cá giỏi nhất làng", "bah": "Dăm 'Dăk: 'Bok tơdăm rôp ka rơgei mă mônh lơ̆m pơlei"}, {"vi": "Bok Pơih: già làng", "bah": "Bok Pơih: Kră pơlei"}, {"vi": "Yă Hlum: mẹ Dăm 'Dăk", "bah": "Yă Hlum: Mĕ Dăm 'Dăk"}, {"vi": "Dăm 'Dơk: em trai Dăm 'Dăk", "bah": "Dăm 'Dơk: Oh drănglo Dăm \"Dăk"}, {"vi": "Dăm Rơh: bạn và cũng là đối thủ của Dăm 'Dăk", "bah": "Dăm Rơh: Bôl duh jĭ bơngai kơnam pang Dăm 'Dăk"}, {"vi": "Bia H'Lan: cô gái được Dăm 'Dăk và Dăm Rơh để ý", "bah": "Bia H'Lan: Yă adruh mă Dăm ' Dăm păng 'Dăm Rơh chăm năng."}, {"vi": "Gã buôn: người buôn cá", "bah": "Gã buôn: Bơngai pơdro ka"}, {"vi": "Mẹ Suối: thần linh bảo vệ dòng suối", "bah": "Mĕ thong 'dak: Yang wei wer thong 'dak"}]}];const IMG={"s1": "img/s1.jpg?v=2026-12-08c", "s10": "img/s10.jpg?v=2026-12-08c", "s11": "img/s11.jpg?v=2026-12-08c", "s12": "img/s12.jpg?v=2026-12-08c", "s13": "img/s13.jpg?v=2026-12-08c", "s14": "img/s14.jpg?v=2026-12-08c", "s15": "img/s15.jpg?v=2026-12-08c", "s16": "img/s16.jpg?v=2026-12-08c", "s17": "img/s17.jpg?v=2026-12-08c", "s17c": "img/s17c.jpg?v=2026-12-08c", "s18": "img/s18.jpg?v=2026-12-08c", "s19": "img/s19.jpg?v=2026-12-08c", "s20": "img/s20.jpg?v=2026-12-08c", "s21a": "img/s21a.jpg?v=2026-12-08c", "s21b": "img/s21b.jpg?v=2026-12-08c", "s22": "img/s22.jpg?v=2026-12-08c", "s25": "img/s25.jpg?v=2026-12-08c", "s26a": "img/s26a.jpg?v=2026-12-08c", "s26b": "img/s26b.jpg?v=2026-12-08c", "s27": "img/s27.jpg?v=2026-12-08c", "s28": "img/s28.jpg?v=2026-12-08c", "s3": "img/s3.jpg?v=2026-12-08c", "s31": "img/s31.jpg?v=2026-12-08c", "s4": "img/s4.jpg?v=2026-12-08c", "s5": "img/s5.jpg?v=2026-12-08c", "s6": "img/s6.jpg?v=2026-12-08c", "s7": "img/s7.jpg?v=2026-12-08c", "s8": "img/s8.jpg?v=2026-12-08c", "s9": "img/s9.jpg?v=2026-12-08c"};
-const TARGETS=["thong 'dak","hnam rông","kră pơlei","bơngai pơdro","gŏ kăng","roh anam","tơpung","tơmo","'long","kơpô","pơlei","chêng","pơyan","Yang","măng","ka"];
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const pick=a=>a[Math.floor(Math.random()*a.length)];
-const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
-const now=()=>{const d=new Date();return today()+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
-const hasBah=st=>st.pages.some(p=>p.bah&&p.bah.length);
-STORIES.forEach(st=>{st.pages.forEach(p=>{p.bah=p.bah||[];p.vi=p.vi||[]});st.pairs=(st.pairs||[]).concat((st.chars||[]).map(c=>({spk:'',vi:c.vi,bah:c.bah}))).concat(st.pages.filter(p=>p.proverb).map(p=>({spk:'',vi:p.proverb.vi,bah:p.proverb.bah})))});
-let code='';try{code=localStorage.getItem('sc-code')||''}catch(e){}
-let S,cur=null;
-const blank=()=>({read:{},fam:{},words:[],events:[],sec:{},pos:{}});
-function load(){try{S=JSON.parse(localStorage.getItem('sc2-'+(code||'chua-co-ma')))||blank()}catch(e){S=blank()}}
-function save(){try{localStorage.setItem('sc2-'+(code||'chua-co-ma'),JSON.stringify(S))}catch(e){}}
-function ev(type,detail,ok){S.events.push({t:now(),d:today(),s:cur?cur.id:'',type,detail:detail||'',ok:ok===undefined?'':(ok?1:0)});save();counts()}
-load();$('code').value=code;
-$('saveCode').onclick=()=>{const c=$('code').value.trim().toUpperCase().replace(/[^A-Z0-9]/g,'');const m=$('codeMsg');if(!/^[A-Z][0-9]{2}[A-Z]$/.test(c)){m.textContent='Mã gồm 1 chữ + 2 số + 1 chữ, ví dụ H07K (chữ cái đầu tên mẹ, ngày sinh, chữ cái đầu tên làng).';m.className='codeMsg warn';return}m.textContent='Đã lưu mã '+c+'. Em chọn truyện để đọc.';m.className='codeMsg ok';code=c;try{localStorage.setItem('sc-code',c)}catch(e){}load();$('code').value=c;shelf();counts();renderLog();ev('mo-ma','');if(pending!==null){const k=pending;pending=null;location.hash=STORIES[k].id;route()}};
-let lastAct=Date.now();['pointerdown','keydown'].forEach(e=>document.addEventListener(e,()=>lastAct=Date.now()));
-setInterval(()=>{if(document.visibilityState==='visible'&&Date.now()-lastAct<60000){S.sec[today()]=(S.sec[today()]||0)+5;save();if(S.sec[today()]%60===0)counts()}},5000);
-function counts(){$('cRead').textContent=Object.keys(S.read).length;$('cOk').textContent=S.events.filter(e=>e.ok===1).length;$('cFam').textContent=Object.keys(S.fam).length;$('cMin').textContent=Math.round(Object.values(S.sec).reduce((a,b)=>a+b,0)/60)}
-$('hero').style.backgroundImage='url('+IMG.s1+')';
-function shelf(){$('shelf').innerHTML=STORIES.map((st,i)=>{const ok=hasBah(st),n=st.pages.length,r=Object.keys(S.read).filter(k=>k.startsWith(st.id+':')).length;
- return `<button class="book" data-i="${i}"><img src="${IMG[st.cover]||''}" alt="" loading="lazy"><span class="bd"><span class="hint">Truyện ${st.no} · ${n} trang</span><h2>${esc(st.title)}</h2><span class="tag ${ok?'ok':'wait'}">${ok?'Đủ lời Bahnar':'Chờ lời Bahnar'}</span><span class="bar"><i style="width:${Math.round(r/n*100)}%"></i></span><span class="hint">${ok?'Đã đọc '+r+' / '+n+' trang':'Đọc lời Việt trước khi có lời Bahnar'}</span></span></button>`}).join('')}
-$('shelf').onclick=e=>{const b=e.target.closest('.book');if(!b)return;const id=STORIES[+b.dataset.i].id;if(location.hash==='#'+id)route();else location.hash=id};
-let pending=null;
-function needCode(i){pending=i;history.replaceState(null,'','#thu-vien');showLib();const m=$('codeMsg');m.textContent='Em nhập mã của mình (1 chữ + 2 số + 1 chữ, giống mã trên phiếu khảo sát) rồi bấm “Lưu mã” để đọc truyện.';m.className='codeMsg warn';$('code').focus();window.scrollTo(0,0)}
-function route(){const h=location.hash.slice(1);const i=STORIES.findIndex(s=>s.id===h);if(i>=0){if(!code){needCode(i);return}openStory(i)}else showLib()}
-function showLib(){cur=null;$('story').hidden=true;$('lib').hidden=false;shelf();counts();renderLog()}
-$('back').onclick=()=>{if(location.hash==='#thu-vien')showLib();else location.hash='thu-vien'};
-window.addEventListener('hashchange',route);
-function openStory(i){cur=STORIES[i];$('lib').hidden=true;$('story').hidden=false;window.scrollTo(0,0);
- $('sTitle').textContent='Truyện '+cur.no+'. '+cur.title;const ok=hasBah(cur);$('sTag').textContent=ok?'Đủ lời Bahnar':'Chờ lời Bahnar';$('sTag').className='tag '+(ok?'ok':'wait');
- $('pageSel').innerHTML=cur.pages.map((p,k)=>`<option value="${k}">Trang ${p.page}</option>`).join('');
- tab('read');showPage();if(ok){mNew();oNew();cNew()}renderWords()}
-function tab(t){document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x.dataset.t===t));const ok=hasBah(cur);
- document.querySelectorAll('#story .panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+((t==='read'||ok)?t:'none')))}
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab(b.dataset.t);if(b.dataset.t==='words')renderWords()});
-const pos=()=>S.pos[cur.id]||0;
-const chapOf=i=>{for(let k=i;k>=0;k--)if(cur.pages[k].chapter)return k;return 0};
-const clean=t=>t.replace(/^[“”"'.,:;!?…()]+|[“”".,:;!?…()]+$/g,'');
-function wordsHtml(line,pg){return line.split(/(\s+)/).map(t=>/\S/.test(t)?`<span class="w${S.words.some(w=>w.w===clean(t))?' mark':''}" tabindex="0" data-w="${esc(clean(t))}" data-p="${pg}">${esc(t)}</span>`:t).join('')}
-function showPage(){const i=pos(),p=cur.pages[i],ok=hasBah(cur);$('pageSel').value=i;
- $('pImg').src=IMG[p.img||cur.cover]||'';$('imgNote').textContent=p.img?'Chạm vào chữ Bahnar em chưa biết để ghi vào sổ từ.':'Tranh tạm: nhóm sẽ vẽ tranh cho từng trang của truyện này.';
- $('pChap').textContent=cur.pages[chapOf(i)].chapter||'';$('pNo').textContent='Trang '+p.page+' / '+cur.pages.length;
- if(ok){$('pBah').innerHTML=p.bah.map(l=>`<p class="btxt bah">${wordsHtml(l,p.page)}</p>`).join('')+(p.proverb?`<p class="btxt bah"><b>${esc(p.proverb.bah)}</b></p>`:'');$('pVi').className='vtxt';$('pVi').hidden=!$('showVi').checked;$('viWrap').hidden=false;$('readBtns').hidden=false;$('famCard').hidden=false}
- else{$('pBah').innerHTML='<div class="notice">Lời Bahnar của trang này đang chờ cô giáo Ngữ văn viết và già làng duyệt.</div>';$('pVi').className='vtxt main';$('pVi').hidden=false;$('viWrap').hidden=true;$('readBtns').hidden=true;$('famCard').hidden=true}
- $('pVi').innerHTML=p.vi.map(l=>`<p>${esc(l)}</p>`).join('')+(p.proverb?`<p><b>${esc(p.proverb.vi)}</b></p>`:'');
- $('readFb').textContent=S.read[cur.id+':'+p.page]?'Em đã đọc trang này.':'';$('readFb').className='fb ok';$('play').hidden=true}
-$('showVi').onchange=()=>{$('pVi').hidden=!$('showVi').checked;if($('showVi').checked)ev('xem-loi-viet','trang '+cur.pages[pos()].page)};
-const go=d=>{const n=pos()+d;if(n>=0&&n<cur.pages.length){S.pos[cur.id]=n;save();showPage()}};
-$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);$('pageSel').onchange=e=>{S.pos[cur.id]=+e.target.value;save();showPage()};
-document.addEventListener('keydown',e=>{if(!cur||!$('p-read').classList.contains('on')||/INPUT|SELECT/.test(document.activeElement.tagName))return;if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
-$('doneRead').onclick=()=>{const k=cur.id+':'+cur.pages[pos()].page;if(!S.read[k]){S.read[k]=now();ev('doc-trang','trang '+cur.pages[pos()].page)}$('readFb').textContent='Em đã đọc xong trang này.';$('readFb').className='fb ok'};
-$('famBtn').onclick=()=>{const key=cur.id+':'+(cur.pages[chapOf(pos())].chapter||'');if(!S.fam[key]){S.fam[key]=$('famWho').value;ev('doc-gia-dinh',(cur.pages[chapOf(pos())].chapter||'')+' – '+$('famWho').value)}$('readFb').textContent='Cảm ơn em đã đọc cho gia đình nghe.';$('readFb').className='fb ok'};
-let mr=null,chunks=[],t0=0;
-$('rec').onclick=async()=>{if(mr&&mr.state==='recording'){mr.stop();return}
- try{const st=await navigator.mediaDevices.getUserMedia({audio:true});mr=new MediaRecorder(st);chunks=[];t0=Date.now();
-  mr.ondataavailable=e=>chunks.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());const a=$('play');a.src=URL.createObjectURL(new Blob(chunks,{type:mr.mimeType}));a.hidden=false;$('rec').textContent='Ghi âm giọng đọc';$('rec').classList.remove('red');ev('ghi-am','trang '+cur.pages[pos()].page+' – '+Math.round((Date.now()-t0)/1000)+' giây');$('readFb').textContent='Em nghe lại giọng mình, so với cách ông bà đọc nhé.';$('readFb').className='fb ok'};
-  mr.start();$('rec').textContent='Dừng ghi âm';$('rec').classList.add('red')}
- catch(e){$('readFb').textContent='Máy này chưa cho ghi âm. Em mở tệp ứng dụng bằng Chrome trên điện thoại hoặc máy phòng Tin.';$('readFb').className='fb no'}};
-let curW=null;
-$('pBah').addEventListener('click',e=>{const s=e.target.closest('.w');if(!s)return;curW={w:s.dataset.w,p:+s.dataset.p};$('dW').textContent=curW.w;const ex=S.words.find(x=>x.w===curW.w);$('dMean').value=ex?ex.m:'';$('dlg').classList.add('on');$('dMean').focus()});
-$('pBah').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList.contains('w'))e.target.click()});
-$('dClose').onclick=()=>$('dlg').classList.remove('on');
-$('dSave').onclick=()=>{const m=$('dMean').value.trim();const ex=S.words.find(x=>x.w===curW.w);if(ex)ex.m=m;else{S.words.push({w:curW.w,m,p:curW.p,s:cur.id,t:now()});ev('ghi-tu',curW.w)}save();$('dlg').classList.remove('on');showPage()};
-function renderWords(){const ws=S.words.filter(w=>(w.s||'t3')===cur.id);$('wBody').innerHTML=ws.length?ws.map(w=>`<tr><td class="bah">${esc(w.w)}</td><td><input data-w="${esc(w.w)}" value="${esc(w.m)}" aria-label="Nghĩa" style="width:100%"></td><td class="num">${w.p}</td></tr>`).join(''):'<tr><td colspan="3" class="hint">Chưa có chữ nào. Vào Đọc truyện và chạm vào chữ em chưa biết.</td></tr>';
- $('chBody').innerHTML=(cur.chars||[]).length?cur.chars.map(c=>`<tr><td class="bah">${esc(c.bah)}</td><td>${esc(c.vi)}</td></tr>`).join(''):'<tr><td class="hint">Truyện này chưa có bảng nhân vật song ngữ.</td></tr>'}
-$('wBody').addEventListener('change',e=>{const w=S.words.find(x=>x.w===e.target.dataset.w);if(w){w.m=e.target.value.trim();save()}});
-let mCur=null;
-function mNew(){mCur=pick(cur.pairs);$('mQ').textContent=mCur.bah;$('mFb').textContent='';$('mOpts').dataset.done='0';
- const opts=shuffle([mCur].concat(shuffle(cur.pairs.filter(p=>p!==mCur&&p.vi!==mCur.vi)).slice(0,3)));
- $('mOpts').innerHTML=opts.map(o=>`<button class="opt" data-ok="${o===mCur?1:0}">${esc((o.spk?o.spk+': ':'')+o.vi)}</button>`).join('')}
-$('mOpts').onclick=e=>{const b=e.target.closest('.opt');if(!b||$('mOpts').dataset.done==='1')return;const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');$('mOpts').querySelector('[data-ok="1"]').classList.add('ok');$('mOpts').dataset.done='1';$('mFb').textContent=ok?'Đúng rồi!':'Chưa đúng. Đọc lại câu và xem đáp án được tô xanh.';$('mFb').className='fb '+(ok?'ok':'no');ev('ghep-loi',mCur.bah.slice(0,40),ok)};
-$('mNext').onclick=mNew;
-let oCur=null,oAns=[],oPool=[];
-function chunkify(s){const w=s.replace(/[“”"]/g,'').trim().split(/\s+/);const n=Math.max(1,Math.ceil(w.length/6));const out=[];for(let i=0;i<w.length;i+=n)out.push(w.slice(i,i+n).join(' '));return out}
-function oNew(){oCur=pick(cur.pairs);oCur.ch=chunkify(oCur.bah);oAns=[];$('oVi').textContent=(oCur.spk?oCur.spk+': ':'')+oCur.vi;$('oFb').textContent='';oPool=shuffle(oCur.ch.map(c=>({c})));oDraw()}
-function oDraw(){$('oPool').innerHTML=oPool.map((x,k)=>`<button class="chip" data-k="${k}">${esc(x.c)}</button>`).join('');$('oAns').innerHTML=oAns.map(x=>`<span class="chip">${esc(x.c)}</span>`).join('')}
-$('oPool').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;oAns.push(oPool.splice(+b.dataset.k,1)[0]);oDraw()};
-$('oUndo').onclick=()=>{if(oAns.length){oPool.push(oAns.pop());oDraw()}};
-$('oCheck').onclick=()=>{if(oPool.length){$('oFb').textContent='Em xếp hết các cụm rồi hãy kiểm tra.';$('oFb').className='fb no';return}const ok=oAns.map(x=>x.c).join(' ')===oCur.ch.join(' ');$('oFb').textContent=ok?'Đúng thứ tự!':'Chưa đúng. Câu đúng là: '+oCur.ch.join(' ');$('oFb').className='fb '+(ok?'ok':'no');ev('xep-cau',oCur.bah.slice(0,40),ok)};
-$('oNext').onclick=oNew;
-const re=t=>new RegExp('(^|[\\s"“(])('+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?=$|[\\s,.;:!?"”)])','i');
-let cCur=null;
-function cNew(){const lines=cur.pairs.map(p=>({bah:p.bah,vi:(p.spk?p.spk+': ':'')+p.vi})).concat(cur.pages.flatMap(p=>p.bah.map(b=>({bah:b,vi:p.vi.join(' '),pg:p.page}))));
- const cl=lines.map(l=>({l,ts:TARGETS.filter(t=>re(t).test(l.bah))})).filter(x=>x.ts.length);if(!cl.length){$('cQ').textContent='Truyện này chưa đủ câu để luyện điền chữ.';$('cOpts').innerHTML='';return}
- const x=pick(cl),t=pick(x.ts),m=x.l.bah.match(re(t));cCur={ans:m[2]};
- $('cQ').textContent=x.l.bah.replace(re(t),'$1 ______ ');$('cHint').textContent=(x.l.pg?'Trang '+x.l.pg+'. ':'')+'Nghĩa: '+x.l.vi;$('cFb').textContent='';$('cOpts').dataset.done='0';
- const opts=shuffle([t].concat(shuffle(TARGETS.filter(y=>y.toLowerCase()!==t.toLowerCase())).slice(0,3)));
- $('cOpts').innerHTML=opts.map(o=>`<button class="opt bah" data-ok="${o===t?1:0}">${esc(o)}</button>`).join('')}
-$('cOpts').onclick=e=>{const b=e.target.closest('.opt');if(!b||$('cOpts').dataset.done==='1')return;const ok=b.dataset.ok==='1';b.classList.add(ok?'ok':'no');$('cOpts').querySelector('[data-ok="1"]').classList.add('ok');$('cOpts').dataset.done='1';$('cFb').textContent=ok?'Đúng rồi!':'Chưa đúng. Chữ đúng được tô xanh.';$('cFb').className='fb '+(ok?'ok':'no');ev('dien-chu',cCur.ans,ok)};
-$('cNext').onclick=cNew;
-function days(){const m={};const add=d=>m[d]=m[d]||{min:0,read:0,ok:0,tot:0,rec:0,fam:0};Object.entries(S.sec).forEach(([d,s])=>{add(d);m[d].min=Math.round(s/60)});
- S.events.forEach(e=>{add(e.d);const r=m[e.d];if(e.type==='doc-trang')r.read++;if(e.ok!=='')r.tot++;if(e.ok===1)r.ok++;if(e.type==='ghi-am')r.rec++;if(e.type==='doc-gia-dinh')r.fam++});return Object.entries(m).sort((a,b)=>b[0].localeCompare(a[0]))}
-function renderLog(){const ds=days();$('dayBody').innerHTML=ds.length?ds.map(([d,r])=>`<tr><td>${d}</td><td class="num">${r.min}</td><td class="num">${r.read}</td><td class="num">${r.ok} / ${r.tot}</td><td class="num">${r.rec}</td><td class="num">${r.fam}</td></tr>`).join(''):'<tr><td colspan="6" class="hint">Chưa có buổi luyện nào.</td></tr>'}
-function csv(){const q=v=>'"'+String(v).replace(/"/g,'""')+'"';const rows=[['ma','ngay','phut','trang_doc','dung','so_cau','ghi_am','doc_gia_dinh']].concat(days().map(([d,r])=>[code||'',d,r.min,r.read,r.ok,r.tot,r.rec,r.fam]));
- const evs=[['ma','thoi_gian','truyen','hoat_dong','chi_tiet','dung']].concat(S.events.map(e=>[code||'',e.t,e.s||'',e.type,e.detail,e.ok]));return rows.map(r=>r.map(q).join(',')).join('\n')+'\n\n'+evs.map(r=>r.map(q).join(',')).join('\n')}
-$('copyLog').onclick=async()=>{if(!code){$('logFb').textContent='Em nhập và lưu mã trước khi sao chép.';$('logFb').className='fb no';return}try{await navigator.clipboard.writeText(csv());$('logFb').textContent='Đã sao chép. Em dán vào câu E14 của phiếu lần 3.';$('logFb').className='fb ok'}catch(e){$('logFb').textContent='Máy chưa cho sao chép tự động. Em dùng nút Tải tệp CSV.';$('logFb').className='fb no'}};
-$('dlLog').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+csv()],{type:'text/csv'}));a.download='nhatky_'+(code||'chuacoma')+'_'+today()+'.csv';document.body.appendChild(a);a.click();a.remove()}catch(e){}};
-route();
-}
+<script>"use strict";
+var __awaiter = (this && this.__awaiter) || function (thisArg, _arguments, P, generator) {
+    function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
+    return new (P || (P = Promise))(function (resolve, reject) {
+        function fulfilled(value) { try { step(generator.next(value)); } catch (e) { reject(e); } }
+        function rejected(value) { try { step(generator["throw"](value)); } catch (e) { reject(e); } }
+        function step(result) { result.done ? resolve(result.value) : adopt(result.value).then(fulfilled, rejected); }
+        step((generator = generator.apply(thisArg, _arguments || [])).next());
+    });
+};
+var __generator = (this && this.__generator) || function (thisArg, body) {
+    var _ = { label: 0, sent: function() { if (t[0] & 1) throw t[1]; return t[1]; }, trys: [], ops: [] }, f, y, t, g = Object.create((typeof Iterator === "function" ? Iterator : Object).prototype);
+    return g.next = verb(0), g["throw"] = verb(1), g["return"] = verb(2), typeof Symbol === "function" && (g[Symbol.iterator] = function() { return this; }), g;
+    function verb(n) { return function (v) { return step([n, v]); }; }
+    function step(op) {
+        if (f) throw new TypeError("Generator is already executing.");
+        while (g && (g = 0, op[0] && (_ = 0)), _) try {
+            if (f = 1, y && (t = op[0] & 2 ? y["return"] : op[0] ? y["throw"] || ((t = y["return"]) && t.call(y), 0) : y.next) && !(t = t.call(y, op[1])).done) return t;
+            if (y = 0, t) op = [op[0] & 2, t.value];
+            switch (op[0]) {
+                case 0: case 1: t = op; break;
+                case 4: _.label++; return { value: op[1], done: false };
+                case 5: _.label++; y = op[1]; op = [0]; continue;
+                case 7: op = _.ops.pop(); _.trys.pop(); continue;
+                default:
+                    if (!(t = _.trys, t = t.length > 0 && t[t.length - 1]) && (op[0] === 6 || op[0] === 2)) { _ = 0; continue; }
+                    if (op[0] === 3 && (!t || (op[1] > t[0] && op[1] < t[3]))) { _.label = op[1]; break; }
+                    if (op[0] === 6 && _.label < t[1]) { _.label = t[1]; t = op; break; }
+                    if (t && _.label < t[2]) { _.label = t[2]; _.ops.push(op); break; }
+                    if (t[2]) _.ops.pop();
+                    _.trys.pop(); continue;
+            }
+            op = body.call(thisArg, _);
+        } catch (e) { op = [6, e]; y = 0; } finally { f = t = 0; }
+        if (op[0] & 5) throw op[1]; return { value: op[0] ? op[1] : void 0, done: true };
+    }
+};
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+(function () {
+    var _this = this;
+    var STORIES = [{ "id": "t1", "no": 1, "title": "Tiếng nói của mẹ", "cover": "s9", "pages": [{ "page": 1, "chapter": "CHƯƠNG 1. CÔ GÁI Ở KHU NỘI TRÚ", "vi": ["Bia Lin học lớp 10, ở khu nội trú của trường. Ở trường, cô nói tiếng Việt từ sáng đến tối. Cuối tuần về làng, mẹ gọi cô bằng tiếng Bahnar, Lin lại trả lời bằng tiếng Việt."] }, { "page": 2, "vi": ["Bà nội đã già, mắt mờ, chỉ nói tiếng Bahnar. Mỗi tối bên bếp lửa, bà kể chuyện ngày xưa. Lin nghe hiểu, nhưng có nhiều từ cũ cô chưa nghe bao giờ."] }, { "page": 3, "vi": ["Một tối, bà hỏi: “Lin ơi, con còn nhớ bài hát ru mẹ con hát ngày con còn nhỏ không?” Lin lắc đầu. Bà im lặng nhìn ngọn lửa rất lâu."] }, { "page": 4, "chapter": "CHƯƠNG 2. CUỐN VỞ TRONG CHIẾC GÙI CŨ", "vi": ["Trong chiếc gùi cũ, Lin tìm thấy cuốn vở mẹ dùng hồi đi học. Ở trang cuối, mẹ chép lời ru bằng chữ Bahnar. Lin đọc từng chữ, vấp mãi ở những dấu lạ."] }, { "page": 5, "vi": ["Trở lại trường, Lin hỏi cô giáo Ngữ văn. Cô chỉ cho Lin cách đọc từng âm, từng dấu. Tối nào ở khu nội trú, Lin cũng tập đọc lời ru và ghi từ chưa biết vào sổ."] }, { "page": 6, "chapter": "CHƯƠNG 3. LỜI RU TRỞ VỀ", "vi": ["Cuối tuần, Lin ngồi bên bà, đọc chậm từng câu. Bà nhắm mắt, môi mấp máy hát theo. Đến chỗ Lin đọc sai, bà sửa lại rồi cười."] }, { "page": 7, "vi": ["Mẹ đi rẫy về, đứng lặng ở cửa nghe. Mẹ nói: “Lời ru này bà dạy mẹ. Giờ con đọc lại cho bà nghe.”"] }, { "page": 8, "vi": ["Ở trường, mỗi tuần Lin dán một từ Bahnar lên bảng tin. Các bạn Bahnar bắt đầu hỏi nhau nghĩa. Lin nghĩ: tiếng nói của mẹ còn mãi khi còn người nói, còn người đọc."] }] }, { "id": "t2", "no": 2, "title": "Tiếng chiêng trên đỉnh núi", "cover": "s17c", "pages": [{ "page": 1, "chapter": "CHƯƠNG 1. CHÀNG TRAI ĐEO TAI NGHE", "vi": ["Dăm Prăk học lớp 11. Lúc nào cậu cũng đeo tai nghe, nghe nhạc trên điện thoại, cả khi đi lên rẫy cùng ông."] }, { "page": 2, "vi": ["Ông nội Prăk là người đánh chiêng giỏi nhất làng. Mùa lúa mới sắp đến, ông gọi thanh niên lên nhà rông tập chiêng. Prăk bảo ông: “Cháu bận học.”"] }, { "page": 3, "vi": ["Ông không giận, chỉ nói: “Mỗi chiếc chiêng có một tiếng riêng. Đánh một mình thì chỉ là tiếng kêu. Đánh cùng nhau mới thành bài.”"] }, { "page": 4, "chapter": "CHƯƠNG 2. ĐÊM TẬP Ở NHÀ RÔNG", "vi": ["Prăk đi theo cho ông vui. Cậu đứng ngoài, nhìn các anh lớn đánh chiêng, nghe người già hát những câu cậu chỉ hiểu một nửa."] }, { "page": 5, "vi": ["Đêm trước lễ, một anh trong đội chiêng bị sốt. Ông nhìn Prăk: “Cháu đã nghe đủ rồi. Cầm chiêng đi.”"] }, { "page": 6, "vi": ["Lần đầu, Prăk đánh lệch nhịp. Ông không mắng, chỉ đánh chậm lại để cậu theo kịp. Đến lượt thứ ba, tiếng chiêng của cậu đã hòa vào cả đội."] }, { "page": 7, "chapter": "CHƯƠNG 3. MÙA LÚA MỚI", "vi": ["Đêm lễ, tiếng chiêng vang lên tận đỉnh núi. Người già hát lời chúc bằng tiếng Bahnar. Prăk xin ông đọc chậm từng câu để cậu chép ra giấy."] }, { "page": 8, "vi": ["Sau mùa lễ, Prăk vẫn nghe nhạc trên điện thoại, nhưng trong máy có thêm một thư mục: tiếng chiêng của làng và lời hát ông đọc. Cậu hiểu: mỗi người giữ một tiếng thì cả làng mới thành bài."] }] }, { "id": "t3", "no": 3, "title": "Dăm 'Dăk và lời thề với dòng suối", "cover": "s22", "pages": [{ "page": 1, "img": "s3", "vi": ["Ngày xưa, xưa lắm, có một ngôi làng Bahnar nằm bên dòng suối lớn. Nước suối trong như mắt nai, cá nhiều như sao trời. Cả làng gọi dòng suối ấy là mẹ."], "bah": ["Chăl xơ̆ki xơ̆kach, 'dei mĭnh pôm pơlei 'de kon Bahnar oei jĭh thong 'dak tih. 'Dak thong mă ei hlăng 'lơ̆ng thoi găr măt jĭl. 'De kon pơlei krao thong 'dak ei jĭ mĕ."], "chapter": "CHƯƠNG 1. NGÔI LÀNG BÊN SUỐI MẸ" }, { "page": 2, "img": "s4", "vi": ["Dưới chân làng, suối chia thành nhiều khúc. Có khúc nước nông cho trẻ con tắm. Có khúc nước chảy xiết cho đàn ông đặt rọ. Và có một vực sâu, nước xanh thẫm như lá non, gọi là vực 'Dăk Krông. Người già bảo, vực ấy là nơi Mẹ Suối ngủ. Cá mẹ về đó đẻ trứng, cá con lớn lên rồi mới bơi ra khắp các khúc suối."], "bah": ["Ah jĭ jơ̆ng pơlei, thong ro klah jing lơ hơnglah. 'Dei hơnglah 'dak 'dơng wă 'de haioh gơh hŭm 'nhao dŭh 'dei hơnglah 'dak ro kơdrăih wă 'de gơh 'năk ka. Mă loi 'dei mĭnh tơnŏk 'dak jrŭ, nhơk thoi hla pơda, 'de anăn mơnoh jĭ tơnŏk 'Dăk Krông. 'De kră khan tơnŏk 'dak mơnoh jĭ anih Yang tep.Ka glơi wĭh tơnŏh wă chĕh, ka kon tih iă gô glơi hnha tơ hơnglah thong 'dak anai."] }, { "page": 3, "img": "s5", "vi": ["Già làng Bok Pơih đã sống qua sáu mươi mùa rẫy. Tóc ông trắng như mây buổi sáng, giọng ông trầm như tiếng chiêng cái. Mỗi tối ở nhà rông, ông thường nhắc:", "“Cá trong suối không phải của riêng ai. Cá là của người hôm nay và của con cháu ngày mai. Lấy cá thì lấy cá lớn, chừa cá nhỏ. Mùa cá đẻ thì đừng xuống vực 'Dăk Krông.”"], "bah": ["Kră pơlei - Bok Pơih xang erih găn hloh tơdrâu jĭt pơyan 'de kăt 'ba. Xơ̆k bok kok thoi hơmơl pơgê hrô̆ih, bơr bok tơnơ̆m thoi chêng. Rĭm măng , ah jĭ hnam rông, bok pơma tơbăt:", "\" Ka lơ̆m thong 'dak kơxĭ tơmam phara kơdih kơ bu. Ka jĭ tơmam ăn 'de kon pơlei năr âu duh jĭ tơmam ăn kơ 'de kon xâu xe ning mônh. Tăng hơnhuơ̆l noh thei rôp ka tĭh, tơ'nglaĭh ka kon. Khei ka chĕh nĕ kơ jur tơ tơnŏk 'Dăk Krông"] }, { "page": 4, "img": "s6", "vi": ["Trong làng có chàng Dăm 'Dăk, mười tám mùa rẫy. Chàng chạy nhanh hơn con nai, lặn lâu hơn con rái cá. Chàng ném lưới một lần thì được cá đầy một gùi. Con gái đi lấy nước hay đứng lại nhìn chàng lội suối, rồi mỉm cười. Nhưng Dăm 'Dăk có một tật: chàng hay khoe. Bắt được con cá to, chàng giơ lên cao cho cả bến nước thấy. Gặp ai cũng kể hôm nay được bao nhiêu gùi."], "bah": ["Lơ̆m pơlei 'dei Dăm 'Dăk, mĭnh jĭt hngiam xơnăm. Hăp kơdâu hmĕnh yôh kơ jĭl, môch 'dak 'dunh yôh kơ ka. Mĭnh 'măng hăp tơnglaih xơnhoăl 'dei mĭnh jop ka, 'de adruh bô̆k wăk 'dăk bôh hăp xara dơ̆ng năng klaih yôp nă. Chŏng mă̆ Dam 'Dăk ga xô̆ yôl pơra kơ'de hagâm hăp tơnglaih xơnhoăl 'dei ka lơ. Rôp 'dei ka tih, hăp yơl kơjung ăn 'dĭ 'dăng 'de 'bôh. Jrâm bu duh pơra năr âu 'dei dôm jop ka."], "chapter": "CHƯƠNG 2. CHÀNG TRAI CHẠY NHANH HƠN CON NAI" }, { "page": 5, "img": "s7", "vi": ["Người không chịu được việc đó nhất là Dăm Rơh. Dăm Rơh khỏe và chịu khó, nhưng bắt cá bao giờ cũng thua Dăm 'Dăk một chút. Một chút ấy cứ lớn dần trong lòng, như hòn đá nhỏ trong gùi đi xa càng thấy nặng."], "bah": ["Dăm Rơh kơtơng thoi noh ưh kơlăp. Dăm Rơh pran păng pơ'nam, chŏng rôp ka layơ dŭh drŭh yôh kơ Dăm 'Dăk. Tơdrong iĕ iĕn ei rai tih lơ̆m bơnôh lelăi thoi tơmo hu lơ̆m jop pŭ rai 'dunh rai mơn hngăm."] }, { "page": 6, "img": "s8", "vi": ["Cả hai chàng đều để ý Bia H'Lan, cô gái có giọng hát trong như tiếng nước chảy. Cô không nói mình thích ai, chỉ chỉ tay ra dòng suối.", "Bia H'Lan: “Người nào biết thương suối thì biết thương người.”"], "bah": ["Bu duh lĕ bre hăp xara hưch kơ Bia H'Lan, yă adruh 'dei bơr hri thoi 'dak ro, Bia H'Lan kơ 'dei pơră hăp hưch kơ bu, pôm khan:", "Bia H'Lan: \"Bok mă yơ 'dei 'don manat kơ thong 'dak bok mơnoh gô wao manat kơ 'de anai\""] }, { "page": 7, "img": "s9", "vi": ["Dăm 'Dăk lại hiểu theo cách của mình: thương người là lấy được nhiều cá nhất. Ở nhà, mẹ chàng vừa dệt vải vừa nhắc nhở.", "Yă Hlum: “Con ơi, cha con ngày xưa cũng bắt cá giỏi, nhưng chưa bao giờ khoe. Cá biết xấu hổ thay cho người hay khoe đấy.”"], "bah": ["Dăm 'Dăk păng thoi ei, hăp wao kiơ̆ 'don kơdih. Hăp tơchĕng: Mannat kơ 'de jĭ rôp 'dei ka mă lơ nhăk wih ăn kơ pơlei. Ah hnam, mĕ Dăm 'Dăk jĭ yă Hlum, klo hăp lôch dơ̆ng Dăm 'Dơk oei tep lơ̆m jŏp hăp. Hăp khan lĕ:", "Yă Hlum: \" Ơ dăm! Bă e xơ̆ki rôp ka rơgei, chŏng bă e kơlah chă yôl pơra kơ'de. Ka dŭh lĕ kơdơ̆ tang kơ bơngai chă yôl pơra noh dăm\""] }, { "page": 8, "img": "s10", "vi": ["Năm ấy mùa khô đến sớm. Suối co lại, lộ ra những tảng đá trắng như xương trâu, cá dồn cả về vực Đăk Krông. Một buổi chiều, có gã buôn lạ theo đường mòn vào làng."], "bah": ["Xơnăm mă ei, khei phang pơtơm hrô̆ih. Thong 'dak hrơ̆, tơmo kok lĕch prêl pral thoi kơtiêng kơpô. Ka akŏm glơi wĭh tơ tơnŏk Đăk Krông. Mĭnh kơxơ̆ ei, 'dei bơngai dơ̆ng anih anai bô̆k kiơ̆ trong chôr hnha tơ pơlei."], "chapter": "CHƯƠNG 3. MÙA KHÔ VÀ GÃ BUÔN CÁ" }, { "page": 9, "img": "s11", "vi": ["Gã buôn đợi đám đông về hết mới lại gần Dăm 'Dăk, mở ra một gói bột trắng mùi hắc.", "Gã buôn: “Chỉ cần rắc một nắm xuống vực sâu, sáng mai cá tự nổi lên. Ta sẽ mua hết và trả cho chàng hai cái nồi đồng, thêm một chuỗi cườm xanh.”", "Dăm 'Dăk: “Vực Đăk Krông là vực cá đẻ. Già làng không cho xuống mùa này.”", "Gã buôn: “Già làng thì biết gì. Chàng không làm thì người khác làm.”"], "bah": ["Hăp gô bôl kơdrâm wih, hăp hnha jĕ, Dăm 'Dăk, ăn kơ Dăm 'Dăk tơ pung kok 'mâu mê̆.", "Bơngai pơdro: \" Dăm ơi! Bĕ dăm jai tŏxĕt tơpung mă âu tơ 'dak, tơning kơnh ka gô 'dông kơdih. Ĭnh gô chonh 'dĭ, ĭnh gô tơwih wăl kơ dăm bar tŏ gŏ kăng, atăm mĭnh roh anam.", "Dăm 'Dăk: \"Tơnŏk 'Dăk Krông jĭ tơnŏk ka chĕh. Kră̆ pơlei ưh kơ lơh phep rôp ka lơ̆m pơyan âu\"", "Bơngai pơdro: Kră pơlei lĕ kiơ nơh. Dăm kuă pơm noh de anai duh pơm"] }, { "page": 10, "img": "s12", "vi": ["Nghĩ đến nồi đồng cho mẹ, chuỗi cườm cho Bia H'Lan, Dăm 'Dăk cầm lấy gói bột. Tối ấy, ở máng nước đầu làng, Bia H'Lan gặp chàng đi ngược về phía suối.", "Bia H'Lan: “Anh đi đâu giờ này? Trăng đã rọi, đường xuống vực trơn lắm.”", "Dăm 'Dăk: “Anh đi đặt rọ. (Lần đầu tiên chàng nói dối cô.)”"], "bah": ["Tơchĕng truh gŏ kăng ăn kơ mĕ, roh anam ăn Bia H'Lan, Dăm 'Dăk iŏk tơpung mă ei. Kơ măng mơnoh, ah hơdrơ̆m, Bia H'Lan jrơ̆m Dăm 'Dăk bô̆k tơ thong 'dak.", "Bia H'Lan: E bô̆k tơ yơ jơ dang ei? Măt khei xang chră, trong bô̆k tơ thong tơblơr jat.", "Dăm 'Dăk: Inh bô̆k 'năk ka. (Măng mă gơgơl hăp pơma hơlĕnh kơ Bia H'Lan)"] }, { "page": 11, "img": "s25", "vi": ["Sáng ra, cá to, cá nhỏ, cá mẹ đều nổi trắng mặt vực. Chàng chưa bao giờ bắt được nhiều cá như thế, nhưng cũng chưa bao giờ thấy lòng mình lạnh như thế.", "Gã buôn: “Cá nhỏ không ra tiền. Chàng để đó mà cho chim.”"], "bah": ["Pơ gê, ka tĭh, ka iĕ, ka yŏng 'dô̆ng kơ pal 'dak. Dăm 'Dăk tam lah 'bôh ka lơ thoi noh chŏng hăp duh tam lah mơn bơnôh hăp tơngĕt thoi ei.", "Bơngai pơdro: Ka iĕ ưh kơ lĕch ên, E 'me ăn kơ xem 'dĕch."], "chapter": "CHƯƠNG 4. BUỔI SÁNG SUỐI KHÓC" }, { "page": 12, "img": "s26b", "vi": ["Gã buôn lấy cá to rồi đi ngay. Ngày thứ hai, cá chết rữa ra, ruồi bay thành đám. Ngày thứ ba, suối bốc mùi, nước đầu làng không còn trong. Trẻ con uống vào, đứa nôn, đứa đau bụng."], "bah": ["Bơngai pơdro ŏk ka tĭh klaih jăk hloi kơtă. Năr mă bar, ka lôch buk, roi par lơ ko pal thong 'dak. Năr mă pêng, 'dak thong 'mâu ôm,'dak hơdrơ̆m pơlei pă 'dei hlăng 'long. 'De haioh et 'dak hơdrơ̆m, 'dei bơngai hăk, 'dei bơngai jĭ klak."] }, { "page": 13, "img": "s26a", "vi": ["Đêm thứ ba, em trai Dăm Dơk lên cơn sốt. Yă Hlum thấy bát nước có mùi lạ, bảo Dăm 'Dăk chạy lên khe núi lấy nước sạch. Chàng chạy trong đêm, ngã không biết bao nhiêu lần.", "Dăm’Dơk: “Anh 'Dăk ơi… em khát…”"], "bah": ["Kơ măng năr pêng, oh Dăm 'Dăk jĭ Dăm 'Dơk pơlŏ. Yă Hlưm tŏng pơnhan 'dak, 'dăk lơ̆m pơnhan 'mâu hơyuh pha pha yă thei dăm 'Dăk bô̆k wăk 'dak xơgaih tơ kông kơnhư̆, Dăm 'Dăk kơdâu lơ̆m măng, pơ̆k pălĕ dôm 'măng, pơham lĕch krưp ah kŭl tăng hăp.", "Dăm 'Dơk: \" Nhŏng 'Dăk ơi …..oh hăl kơ 'dak\""] }, { "page": 14, "img": "s26b", "vi": ["Lúc chàng về, Bia H’ Lan đã ngồi bên bếp lửa nhà chàng. Cô mang lá ổi non và rễ cây bà ngoại dặn, nấu nước cho Đăm Đơk uống. Cô không hỏi gì. Nhưng khi cô ngẩng lên nhìn Đăm Đăk, chàng biết cô đã hiểu. Sáng hôm sau, già làng Bok Pơih cho đánh trống gọi cả làng đến nhà rông."], "bah": ["Dăm 'Dăk wĭh truh hnam, Bia H'Lan xang oei ah jĭ tơnuh ŭnh lơ̆m hnam 'de hăp. Bia H'Lan chĕp hla ôi pơda păng rơ̆h 'long, yă hăp tơtă, pai 'dak ăn Dăm 'Dơk et. Bia H'Lan kơ'dei apĭnh mah mĭnh nơr, chŏng Bia H'Lan 'ngoi năng Dăm 'Dăk, Dăm 'Dăk wao Bia H'Lan xang lĕ tôm tơdrong.", "Pơgê năr dơ̆ng rŏng, Kră pơlei jĭ Bok Pơih thei 'de tôh xơgơr, krao 'dĭ 'dăng kon pơlei hnha tơ hnam rông."] }, { "page": 15, "img": "s27", "vi": ["Nhà rông đông như ngày lễ, nhưng không ai cười. Bok Pơih giơ con cá non chết khô trước ánh lửa.", "Bok Pơih: “Cá này chưa kịp lớn, chưa kịp đẻ. Nó chết vì một thứ đắng ai đó đổ vào bụng Mẹ Suối. Ai đã làm việc này?”"], "bah": ["Jĭ hnam rông, bơngai kơdrâm thoi năr 'de ngôi xô̆, tơ̆ng mă kơ'dei bu mơn xô̆, kơ'dei bu nă kơ bu. Bok Pơih chĕp mĭnh pôm ka kon xang lôch kro, yơ̆l tơngir tôm bôl, ang ŭnh chră̆ 'bô̆h tơdah", "'Bok Pơih: \" Ka mă âu tam hơmau wă tĭh, tam hơmau wă kon, ka mă âu lôch yor 'dei 'de xang ŭk pơgang tăng lơ̆m klak Mĕ thong 'dak. Bu xang pơm tơdrong mă âu?"], "chapter": "CHƯƠNG 5. NGỌN LỬA NHÀ RÔNG PHÁN XỬ" }, { "page": 16, "img": "s5", "vi": ["Dăm Rơh đứng dậy nói:", "Dăm Rơh: “Tôi thấy gã buôn cá đưa gói bột cho Dăm 'Dăk. Gã cũng mời tôi, nhưng tôi không lấy.", "Cả nhà rông ồn lên như tổ ong bị vỡ. Có người đòi bắt Dăm 'Dăk nộp ba con trâu. Có người đòi đuổi chàng ra khỏi làng. Yă Hlum ôm mặt khóc, vì nhà bà không có nổi một con trâu."], "bah": ["Dăm Rơh iung, tơl lĕ:", "Dăm Rơh: \"Ĭnh xang 'bô̆k bơngai pơdro ăn mĭnh hơnŭng tơpung kơ Dăm 'Dăk. Bok mă noh duh tơkơi ĭnh chŏng mă ĭnh kŭa iŏk\"", "De lơ̆m hnam rông pơma rơ ông thoi tơ pu hơmŭch pơchăh. 'Dei 'de thei rôp Dăm 'Dăk 'mong pêng tŏ kơpô. 'dei 'de thei pơpŭh Dăm 'Dăk lĕch dơ̆ng pơlei. Yă Hlum kŭnh măt, nhâm ơ̆h, kơlih hnam yă̆ ưh kơ'dei mah mĭnh pôm kơpô."] }, { "page": 17, "img": "s16", "vi": ["Dăm 'Dăk có thể đổ lỗi cho người khác. Nhưng chàng nhớ đôi mắt em trai, nhớ những con cá non nổi trên mặt nước.", "Dăm 'Dăk: “Là tôi. Tôi tham hai cái nồi đồng. Tôi muốn cả làng nhìn tôi gánh cá về. Tôi đã làm hại suối.”"], "bah": ["Dăm 'Dăk gơh tơpŭ kơ 'de chŏng hăp băt truh găr măt oh hăp pang tôm kon ka 'dông tơ kơpal'dak, hâp khan.", "Dăm 'Dăk: \"Jĭ ĭnh\" Ĭnh ham bar tŏ gŏ kăng. Ĭnh wă pơlei bơ̆n bô̆nh ĭnh tung ka wĭh. Jĭ ĭnh xang pơm 'mê̆ kơ thong 'dak\""] }, { "page": 18, "img": "s27", "vi": ["Nhà rông lặng đi. Bok Pơih nhìn chàng rất lâu rồi nói:", "Bok Pơih: Con dám nói thật, đó là việc của người còn biết xấu hổ. Nhưng lời nói thật không làm cá sống lại., con phải trả bằng đôi tay của con.", "Bok Pơih: “Còn chúng ta đã ăn cá mà không ai hỏi cá từ đâu ra. Lỗi này cả làng cùng mang một phần.”"], "bah": ["'De lơ̆m hnam rông thĕng bơr. Bok Pơih xrê năng Dăm 'Dăk 'dunh, klaih pơma:", "Bok Pơih: \"E xang khĭn pơma tơpăt, e lĕ mơn kơdơ̆ kơ dôm tơdrong e xang pơm. e thei tơwih păng kơpang ti e\"", "'Bok Pơih: \"Gah bơ̆n, bơ̆n xang xa ka ah năr mă gơgơ̆l mă ưh kơ'dei bu chă apĭnh ka dơ̆ng yơ. Yoch mă âu 'dĭ 'dăng bơ̆n pŭ\""] }, { "page": 19, "img": "s13", "vi": ["Tối ấy, Dăm Rơh ngồi một mình ở bến nước. Chàng không vui như mình tưởng. Nếu gã buôn gặp chàng trước, có khi người đứng giữa nhà rông hôm nay đã là chàng."], "bah": ["Măng ei, Dăm Rơh oei mĭnh 'nu ah jĭh thong. Hăp ưh kơ'dei mơn xô̆ thoi hăp xang tơchĕng adroi kơ noh. Hăp lĕ, tơ̆ng bơngai pơdro chă hăp gơgơ̆l, bơngai mă oei tơ anê̆ hnam rông ăn 'de tơlang năr âu jĭ hăp."] }, { "page": 20, "img": "s14", "vi": ["Trong mơ, chàng thấy mình đứng bên vực Đăk Krông và chàng thấy một người đàn bà ôm một đám cá con đã chết khóc nức nở.", "Mẹ Suối: “Con ơi, ta nuôi làng con từ khi ông bà con còn bé. Ta cho con cá khi con đói, cho con nước khi con khát. Sao con lại đổ thuốc đắng vào bụng ta?”", "Dăm 'Dăk: “Mẹ Suối ơi, con biết lỗi rồi. Con phải làm gì để Mẹ hết khóc?”"], "bah": ["Lơ̆m hơpo, Dăm 'Dăk oei ah tơnŏk 'Dăk Krông, hăp 'bôh mĭnh 'nu yă druh kuar kơdih tơ puơ̆l ka, nhâm ơh ol.", "Mĕ thong 'dak: \"Kon ơi! Kon ơi! Iĕm pơngot ĭnh ăn ka, iĕm hăl kơ 'dak ĭnh ăn 'dak hlăng 'lơ̆ng. Khan e ŭk pơgang tăng lơ̆m klak ĭnh?", "Dăm 'Dăk: ' Mĕ thong 'dak ơi! ĭnh lĕ yoch ĭnh bŏih. Ĭnh thei pơm kiơ wă mĕ pă 'dei nhâm?"], "chapter": "CHƯƠNG 6. MẸ SUỐI HIỆN VỀ" }, { "page": 21, "img": "s15", "vi": ["Mẹ Suối đặt vào tay chàng một hòn đá tròn, một hạt giống và một con cá nhỏ còn sống.", "Mẹ Suối: “Đá để xếp nhà cho cá đẻ, hạt để trồng bóng mát cho nước khỏi cạn, cá con để con nhớ. Ba mùa rẫy con chăm, ta sẽ hát lại.”", "Chàng tỉnh dậy: ngoài trời mưa đầu mùa đang rơi, em trai đã hết sốt."], "bah": ["Yă drăkăn ăn Dăm 'Dăk. tơmo wĭl, hơdrĕch 'long, pang mĭnh pôm ka iĕ oei hơrih.", "Mĕ thong 'dak: \"Tơmo wă rơtăp jing par ăn ka chĕh, hơdrĕch 'long mă âu athei pơtăm wă 'dei yưp kuă 'dak hrơ̆, ka mă âu gô tơbăt kơ kon lĕ rĭm pơyan hăp gô tĭh iă tŏxĕt, kon gô rong ka mă âu pêng xơnăm, kơnh ĭnh gô hri hơdrăp\"", "Dăm 'Dăk kơdrăt, tơlăng dơ̆ng tep. Tơ hơgah 'mi pơtơm khei oei ruih, Dăm '.Dơk xang klaih pơlo"] }, { "page": 22, "img": "s28", "vi": ["Sáng ra, chàng mang hai nồi đồng và chuỗi cườm đến nhà rông, kể lại giấc mơ, xin ba mùa rẫy để trả lại cá cho suối.", "Dăm 'Dăk: “Thưa ông, những thứ này là giá của cá con dã bán. Con không dám giữ.”", "Bok Pơih: “Đá để làm vực, cây để giữ bờ, cá con để nuôi lại suối. Con đã nghe được tiếng của Mẹ Suối rồi đấy.”"], "bah": ["Pơ gê hroih, Dăm 'Dăk nhăk gŏ kăng pang roh anam hnha tơ hnam rông pơra kơ Bok Pơih dôm tơdrong hăp xang hơ po 'bôh, pang apinh 'Bok Pơih ăn hăp pêng xơnăm w ă tơ wih ka kơ thong 'dak .", "Dăm 'Dăk: \"Ơ bok! Dôm tơmam mă âu jĭ ĭnh xang tĕch ka jing gơh 'dei. Ĭnh bĭ khĭn chĕp.", "'Bok Pơih: \"Tơmo wă bơ̆ hơ̆ng, 'long wă răk jĭh pŏy, ka kon wă rong thong 'dak. E xang kơtơ̆ng bơr Mĕ thong 'dak boih noh\""] }, { "page": 23, "img": "s17", "vi": ["Làng làm lễ xin lỗi Mẹ Suối. Người già quỳ gối, người trẻ đánh chiêng. Dăm 'Dăk quỳ hàng đầu, tay cầm bó lúa."], "bah": ["Pơlei xoi apinh nĕ jô̆ Mĕ thong 'dak. 'De kr ă̆ kŭl tang, 'de hiaoh tôh chêng, Dăm 'Dăk duh kul tang ah ngir trong pang dhĕp rah hơ chô̆'ba."], "chapter": "CHƯƠNG 7. BA MÙA TRẢ NỢ CHO SUỐI" }, { "page": 24, "img": "s18", "vi": ["Mùa thứ nhất, chàng vớt cá chết, vần đá xếp thành vòng dưới đáy vực cho cá mẹ đẻ. Ngày thứ năm, em 'Dơk theo ôm đá nhỏ. Ngày thứ mười, Dăm Rơh xuống vác tảng đá to nhất.", "Dăm 'Dăk: “Sao cậu lại đến?”", "Dăm Rơh: “Gã buôn cũng đã mời tôi. Tôi không lấy, nhưng tôi không nói với già làng trước đêm đó. Nếu tôi nói sớm hơn, suối đã không khóc.”"], "bah": ["Pơyan mă gơgơ̆l, hăp tŏng pơdĭ ka lôch, hăp iŏk tơmo dơ̆ng anih kơ'dei 'dak, rơtăp jing tơwĭl kơnơ̆m thong 'dak, wă ka yŏng gơh 'dei anih chĕh. Truh năr mă pơ'dăm Dăm 'Dơ̆k hnha gŭm hăp, năr mă mĭnh jĭt Dăm Rơh jur tung tơ mo pang hăp.", "Dăm 'Dăk: Khan e hnha tơ âu?", "Dăm Rơh: \"Kơlih bơngai pơdro duh xang tơkơi ĭnh\" \"Ĭnh kơ'dei iŏk, Kơ măng mơnoh, Ĭnh xang kơ 'dei pơră kơ kră pơlei lĕ. Tơ̆ng ĭnh pơră mă hrô̆ih iă, thong 'dak xang kơ'dei nhâm\""] }, { "page": 25, "img": "s19", "vi": ["Mùa thứ hai, hai chàng lên rừng đào cây con: sung, vối, tre gai, trồng dọc hai bờ vực. Các cô gái gánh nước tưới cây, cả những người từng đòi đuổi Dăm 'Dăk cũng xuống giúp."], "bah": ["Pơyan mă bar, bar 'nu bre tŏk tơ kông xir 'long iĕ: 'long hra,'long kram, tôm kơ 'long mă 'de kră ră khan rơh gơh gơ̆t tĕh kơjăp, 'de adruh lơ̆m pơlei wăk 'dak chrŭih rĭm kơxơ̆. Khul mă wă pơpŭh Dăm 'Dăk xơ̆ dang ei dŭh chĕp nhik hoang tơgŭm."] }, { "page": 26, "img": "s20", "vi": ["Mùa thứ ba, nước trong vực xanh trở lại. Một buổi sáng, Dăm 'Dơk chạy về nhà, giọng run run:", "Dăm 'Dơk: “Anh 'Dăk ơi, có cá con! Cá con đông như kiến ở vòng đá của anh!”", "Dăm 'Dăk vội vàng chạy xuống. Dưới làn nước trong, hàng trăm con cá nhỏ lấp lánh như hạt cườm. Chàng ngồi xuống bờ, lặng im nhìn, không dám thở mạnh."], "bah": ["Pơyan mă pêng, thong 'dak hơblih. 'Dăk hlăng nhơk thoi xơ̆ki. Mĭnh pơgê, Dam 'Dơk kơdâu wĭh tơhnam, bơr tơtơ̆ rah:", "Dăm 'Dơk: Nhŏng 'Dak ơi! 'Dei kon ka iĕ lơ thoi hmôch jĭ tơmo mă nhŏng xang bơ̆ par to\"", "Dăm 'Dăk hơrŏh hơrây kơdâu hnha năng 'dei lơ lan kon ka iĕ hơkar ang thoi dreng mah. Dăm 'Dak tơ oei ah jĭh thong 'dak. Rơheng năng kon ka glơi, hăp kơ khĭn dui jơhngâm dĕh."] }, { "page": 27, "img": "s21a", "vi": ["Cuối mùa thứ ba, trời mưa bảy ngày bảy đêm. Nước lũ đỏ như máu trâu, Người làng thức trắng, sợ bờ suối sạt, nước tràn vào ruộng."], "bah": ["Hơtuch pơyan mă pêng, 'mi tĭh pơ̆h năr pơ̆h măng. 'Dak thong brê thoi pơham kơpô. Kon pơlei trăk plăt măng."], "chapter": "CHƯƠNG 8. TRẬN LŨ VÀ LỜI THỀ BÊN VỰC CẤM" }, { "page": 28, "img": "s21b", "vi": ["Mưa tạnh. Khúc không có cây, bờ đã lở một vệt dài. Còn hai bờ vực có cây, rễ vẫn ôm chặt đất, vòng đá và đàn cá con vẫn còn nguyên.", "Bok Pơih: “Các con thấy chưa. Cây giữ đất, đất giữ nước, nước giữ cá, cá giữ người.”", "Dăm 'Dăk: “Tôi xin thề với Mẹ Suối: mùa cá đẻ tôi không xuống vực, lưới tôi chừa cá nhỏ, tay tôi không cầm bột đắng.”"], "bah": ["'Mi prăng, jĭ hơ'nglah ko'dei 'long, hơ̆ng xang hoăng mĭnh pah. Bar pah hơ̆ng thong 'dei 'long, rơ̆h 'long gơ̆t tĕh, tĕh gơ̆t 'long, 'long gơ̆t hơ̆ng", "Bok Pơih: Iĕm 'de kon tam 'bô̆h. 'Long gâ̆t tĕh, tĕh gâ̆t 'dak, 'dak rong ka, ka rong bơngai.", "Dăm 'Dăk: \" Ĭnh tơ chơ̆t pang Mĕ thong 'dak khei ka chĕh ĭnh kơ'dei jur tơ thong 'dak, xơnhuơl ĭnh kơ'dei rôp kon ka, ti ĭnh ko'dei chĕp hơnŭng tơpung tang."] }, { "page": 29, "img": "s31", "vi": ["Làng đặt lệ mới: vực Đăk Krông là vực cấm. Mùa lúa mới năm ấy, Bia H'Lan nhận vòng đồng của Dăm 'Dăk, không cần chuỗi cườm nào..", "Bia H'Lan: “Em đã bảo rồi: người nào biết thương suối thì biết thương người.”"], "bah": ["Pơlei pơjing khôĭ juăt 'nao: Tonŏk 'Dăk Krông jĭ tonok khă. Khei 'ba 'nao xơnăm mă ei, Bia H'Lan xơng iŏk kong dơ̆ng Dăm 'Dak, ăp ưh kơ'dei roh anam mă yơ. Hăp pơma lĕ:", "Bia H'Lan: 'Bok bu băt kơ thong 'dăk bok mơnoh gô băt kơ kon bơngai\""], "proverb": { "vi": "Lấy cá như lấy nước bằng tay, đủ uống thì thôi, đừng múc cạn suối.", "bah": "Rôp ka thoi 'de tŏng 'dak păng ti, tŏng 'dăk tơgăl kơ et, nĕ kơ tŏng hrơ̆ thong 'dak" } }], "pairs": [{ "spk": "Bia H'Lan", "vi": "Người nào biết thương suối thì biết thương người.", "bah": "Bok mă yơ 'dei 'don manat kơ thong 'dak bok mơnoh gô wao manat kơ 'de anai" }, { "spk": "Yă Hlum", "vi": "Con ơi, cha con ngày xưa cũng bắt cá giỏi, nhưng chưa bao giờ khoe. Cá biết xấu hổ thay cho người hay khoe đấy.", "bah": "Ơ dăm! Bă e xơ̆ki rôp ka rơgei, chŏng bă e kơlah chă yôl pơra kơ'de. Ka dŭh lĕ kơdơ̆ tang kơ bơngai chă yôl pơra noh dăm" }, { "spk": "Gã buôn", "vi": "Chỉ cần rắc một nắm xuống vực sâu, sáng mai cá tự nổi lên. Ta sẽ mua hết và trả cho chàng hai cái nồi đồng, thêm một chuỗi cườm xanh.", "bah": "Dăm ơi! Bĕ dăm jai tŏxĕt tơpung mă âu tơ 'dak, tơning kơnh ka gô 'dông kơdih. Ĭnh gô chonh 'dĭ, ĭnh gô tơwih wăl kơ dăm bar tŏ gŏ kăng, atăm mĭnh roh anam." }, { "spk": "Dăm 'Dăk", "vi": "Vực Đăk Krông là vực cá đẻ. Già làng không cho xuống mùa này.", "bah": "Tơnŏk 'Dăk Krông jĭ tơnŏk ka chĕh. Kră̆ pơlei ưh kơ lơh phep rôp ka lơ̆m pơyan âu" }, { "spk": "Gã buôn", "vi": "Già làng thì biết gì. Chàng không làm thì người khác làm.", "bah": "Kră pơlei lĕ kiơ nơh. Dăm kuă pơm noh de anai duh pơm" }, { "spk": "Bia H'Lan", "vi": "Anh đi đâu giờ này? Trăng đã rọi, đường xuống vực trơn lắm.", "bah": "E bô̆k tơ yơ jơ dang ei? Măt khei xang chră, trong bô̆k tơ thong tơblơr jat." }, { "spk": "Dăm 'Dăk", "vi": "Anh đi đặt rọ. (Lần đầu tiên chàng nói dối cô.)", "bah": "Inh bô̆k 'năk ka. (Măng mă gơgơl hăp pơma hơlĕnh kơ Bia H'Lan)" }, { "spk": "Gã buôn", "vi": "Cá nhỏ không ra tiền. Chàng để đó mà cho chim.", "bah": "Ka iĕ ưh kơ lĕch ên, E 'me ăn kơ xem 'dĕch." }, { "spk": "Dăm 'Dơk", "vi": "Anh 'Dăk ơi… em khát…", "bah": "Nhŏng 'Dăk ơi …..oh hăl kơ 'dak" }, { "spk": "Bok Pơih", "vi": "Cá này chưa kịp lớn, chưa kịp đẻ. Nó chết vì một thứ đắng ai đó đổ vào bụng Mẹ Suối. Ai đã làm việc này?", "bah": "Ka mă âu tam hơmau wă tĭh, tam hơmau wă kon, ka mă âu lôch yor 'dei 'de xang ŭk pơgang tăng lơ̆m klak Mĕ thong 'dak. Bu xang pơm tơdrong mă âu?" }, { "spk": "Dăm Rơh", "vi": "Tôi thấy gã buôn cá đưa gói bột cho Dăm 'Dăk. Gã cũng mời tôi, nhưng tôi không lấy.", "bah": "Ĭnh xang 'bô̆k bơngai pơdro ăn mĭnh hơnŭng tơpung kơ Dăm 'Dăk. Bok mă noh duh tơkơi ĭnh chŏng mă ĭnh kŭa iŏk" }, { "spk": "Dăm 'Dăk", "vi": "Là tôi. Tôi tham hai cái nồi đồng. Tôi muốn cả làng nhìn tôi gánh cá về. Tôi đã làm hại suối.", "bah": "Jĭ ĭnh\" Ĭnh ham bar tŏ gŏ kăng. Ĭnh wă pơlei bơ̆n bô̆nh ĭnh tung ka wĭh. Jĭ ĭnh xang pơm 'mê̆ kơ thong 'dak" }, { "spk": "Bok Pơih", "vi": "Con dám nói thật, đó là việc của người còn biết xấu hổ. Nhưng lời nói thật không làm cá sống lại., con phải trả bằng đôi tay của con.", "bah": "E xang khĭn pơma tơpăt, e lĕ mơn kơdơ̆ kơ dôm tơdrong e xang pơm. e thei tơwih păng kơpang ti e" }, { "spk": "Bok Pơih", "vi": "Còn chúng ta đã ăn cá mà không ai hỏi cá từ đâu ra. Lỗi này cả làng cùng mang một phần.", "bah": "Gah bơ̆n, bơ̆n xang xa ka ah năr mă gơgơ̆l mă ưh kơ'dei bu chă apĭnh ka dơ̆ng yơ. Yoch mă âu 'dĭ 'dăng bơ̆n pŭ" }, { "spk": "Mẹ Suối", "vi": "Con ơi, ta nuôi làng con từ khi ông bà con còn bé. Ta cho con cá khi con đói, cho con nước khi con khát. Sao con lại đổ thuốc đắng vào bụng ta?", "bah": "Kon ơi! Kon ơi! Iĕm pơngot ĭnh ăn ka, iĕm hăl kơ 'dak ĭnh ăn 'dak hlăng 'lơ̆ng. Khan e ŭk pơgang tăng lơ̆m klak ĭnh?" }, { "spk": "Dăm 'Dăk", "vi": "Mẹ Suối ơi, con biết lỗi rồi. Con phải làm gì để Mẹ hết khóc?", "bah": "' Mĕ thong 'dak ơi! ĭnh lĕ yoch ĭnh bŏih. Ĭnh thei pơm kiơ wă mĕ pă 'dei nhâm?" }, { "spk": "Mẹ Suối", "vi": "Đá để xếp nhà cho cá đẻ, hạt để trồng bóng mát cho nước khỏi cạn, cá con để con nhớ. Ba mùa rẫy con chăm, ta sẽ hát lại.", "bah": "Tơmo wă rơtăp jing par ăn ka chĕh, hơdrĕch 'long mă âu athei pơtăm wă 'dei yưp kuă 'dak hrơ̆, ka mă âu gô tơbăt kơ kon lĕ rĭm pơyan hăp gô tĭh iă tŏxĕt, kon gô rong ka mă âu pêng xơnăm, kơnh ĭnh gô hri hơdrăp" }, { "spk": "Dăm 'Dăk", "vi": "Thưa ông, những thứ này là giá của cá con dã bán. Con không dám giữ.", "bah": "Ơ bok! Dôm tơmam mă âu jĭ ĭnh xang tĕch ka jing gơh 'dei. Ĭnh bĭ khĭn chĕp." }, { "spk": "Bok Pơih", "vi": "Đá để làm vực, cây để giữ bờ, cá con để nuôi lại suối. Con đã nghe được tiếng của Mẹ Suối rồi đấy.", "bah": "Tơmo wă bơ̆ hơ̆ng, 'long wă răk jĭh pŏy, ka kon wă rong thong 'dak. E xang kơtơ̆ng bơr Mĕ thong 'dak boih noh" }, { "spk": "Dăm 'Dăk", "vi": "Sao cậu lại đến?", "bah": "Khan e hnha tơ âu?" }, { "spk": "Dăm Rơh", "vi": "Gã buôn cũng đã mời tôi. Tôi không lấy, nhưng tôi không nói với già làng trước đêm đó. Nếu tôi nói sớm hơn, suối đã không khóc.", "bah": "Kơlih bơngai pơdro duh xang tơkơi ĭnh\" \"Ĭnh kơ'dei iŏk, Kơ măng mơnoh, Ĭnh xang kơ 'dei pơră kơ kră pơlei lĕ. Tơ̆ng ĭnh pơră mă hrô̆ih iă, thong 'dak xang kơ'dei nhâm" }, { "spk": "Dăm ‘Dơk", "vi": "Anh 'Dăk ơi, có cá con! Cá con đông như kiến ở vòng đá của anh!", "bah": "Nhŏng 'Dak ơi! 'Dei kon ka iĕ lơ thoi hmôch jĭ tơmo mă nhŏng xang bơ̆ par to" }, { "spk": "Bok Pơih", "vi": "Các con thấy chưa. Cây giữ đất, đất giữ nước, nước giữ cá, cá giữ người.", "bah": "Iĕm 'de kon tam 'bô̆h. 'Long gâ̆t tĕh, tĕh gâ̆t 'dak, 'dak rong ka, ka rong bơngai." }, { "spk": "Dăm 'Dăk", "vi": "Tôi xin thề với Mẹ Suối: mùa cá đẻ tôi không xuống vực, lưới tôi chừa cá nhỏ, tay tôi không cầm bột đắng.", "bah": "Ĭnh tơ chơ̆t pang Mĕ thong 'dak khei ka chĕh ĭnh kơ'dei jur tơ thong 'dak, xơnhuơl ĭnh kơ'dei rôp kon ka, ti ĭnh ko'dei chĕp hơnŭng tơpung tang." }, { "spk": "Bia H'Lan", "vi": "Em đã bảo rồi: người nào biết thương suối thì biết thương người.", "bah": "'Bok bu băt kơ thong 'dăk bok mơnoh gô băt kơ kon bơngai" }], "chars": [{ "vi": "Dăm 'Dăk: chàng trai bắt cá giỏi nhất làng", "bah": "Dăm 'Dăk: 'Bok tơdăm rôp ka rơgei mă mônh lơ̆m pơlei" }, { "vi": "Bok Pơih: già làng", "bah": "Bok Pơih: Kră pơlei" }, { "vi": "Yă Hlum: mẹ Dăm 'Dăk", "bah": "Yă Hlum: Mĕ Dăm 'Dăk" }, { "vi": "Dăm 'Dơk: em trai Dăm 'Dăk", "bah": "Dăm 'Dơk: Oh drănglo Dăm \"Dăk" }, { "vi": "Dăm Rơh: bạn và cũng là đối thủ của Dăm 'Dăk", "bah": "Dăm Rơh: Bôl duh jĭ bơngai kơnam pang Dăm 'Dăk" }, { "vi": "Bia H'Lan: cô gái được Dăm 'Dăk và Dăm Rơh để ý", "bah": "Bia H'Lan: Yă adruh mă Dăm ' Dăm păng 'Dăm Rơh chăm năng." }, { "vi": "Gã buôn: người buôn cá", "bah": "Gã buôn: Bơngai pơdro ka" }, { "vi": "Mẹ Suối: thần linh bảo vệ dòng suối", "bah": "Mĕ thong 'dak: Yang wei wer thong 'dak" }] }];
+    var IMG = { "s1": "img/s1.jpg?v=2026-12-08d", "s10": "img/s10.jpg?v=2026-12-08d", "s11": "img/s11.jpg?v=2026-12-08d", "s12": "img/s12.jpg?v=2026-12-08d", "s13": "img/s13.jpg?v=2026-12-08d", "s14": "img/s14.jpg?v=2026-12-08d", "s15": "img/s15.jpg?v=2026-12-08d", "s16": "img/s16.jpg?v=2026-12-08d", "s17": "img/s17.jpg?v=2026-12-08d", "s17c": "img/s17c.jpg?v=2026-12-08d", "s18": "img/s18.jpg?v=2026-12-08d", "s19": "img/s19.jpg?v=2026-12-08d", "s20": "img/s20.jpg?v=2026-12-08d", "s21a": "img/s21a.jpg?v=2026-12-08d", "s21b": "img/s21b.jpg?v=2026-12-08d", "s22": "img/s22.jpg?v=2026-12-08d", "s25": "img/s25.jpg?v=2026-12-08d", "s26a": "img/s26a.jpg?v=2026-12-08d", "s26b": "img/s26b.jpg?v=2026-12-08d", "s27": "img/s27.jpg?v=2026-12-08d", "s28": "img/s28.jpg?v=2026-12-08d", "s3": "img/s3.jpg?v=2026-12-08d", "s31": "img/s31.jpg?v=2026-12-08d", "s4": "img/s4.jpg?v=2026-12-08d", "s5": "img/s5.jpg?v=2026-12-08d", "s6": "img/s6.jpg?v=2026-12-08d", "s7": "img/s7.jpg?v=2026-12-08d", "s8": "img/s8.jpg?v=2026-12-08d", "s9": "img/s9.jpg?v=2026-12-08d" };
+    var TARGETS = ["thong 'dak", "hnam rông", "kră pơlei", "bơngai pơdro", "gŏ kăng", "roh anam", "tơpung", "tơmo", "'long", "kơpô", "pơlei", "chêng", "pơyan", "Yang", "măng", "ka"];
+    var $ = function (id) { return document.getElementById(id); };
+    var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]); }); };
+    var shuffle = function (a) {
+        var _a;
+        a = a.slice();
+        for (var i = a.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            _a = __read([a[j], a[i]], 2), a[i] = _a[0], a[j] = _a[1];
+        }
+        return a;
+    };
+    var pick = function (a) { return a[Math.floor(Math.random() * a.length)]; };
+    var today = function () { var d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+    var now = function () { var d = new Date(); return today() + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
+    var hasBah = function (st) { return st.pages.some(function (p) { return p.bah && p.bah.length; }); };
+    STORIES.forEach(function (st) { st.pages.forEach(function (p) { p.bah = p.bah || []; p.vi = p.vi || []; }); st.pairs = (st.pairs || []).concat((st.chars || []).map(function (c) { return ({ spk: '', vi: c.vi, bah: c.bah }); })).concat(st.pages.filter(function (p) { return p.proverb; }).map(function (p) { return ({ spk: '', vi: p.proverb.vi, bah: p.proverb.bah }); })); });
+    var code = '';
+    try {
+        code = localStorage.getItem('sc-code') || '';
+    }
+    catch (e) { }
+    var S, cur = null;
+    var blank = function () { return ({ read: {}, fam: {}, words: [], events: [], sec: {}, pos: {} }); };
+    function load() { try {
+        S = JSON.parse(localStorage.getItem('sc2-' + (code || 'chua-co-ma'))) || blank();
+    }
+    catch (e) {
+        S = blank();
+    } }
+    function save() { try {
+        localStorage.setItem('sc2-' + (code || 'chua-co-ma'), JSON.stringify(S));
+    }
+    catch (e) { } }
+    function ev(type, detail, ok) { S.events.push({ t: now(), d: today(), s: cur ? cur.id : '', type: type, detail: detail || '', ok: ok === undefined ? '' : (ok ? 1 : 0) }); save(); counts(); }
+    load();
+    $('code').value = code;
+    $('saveCode').onclick = function () { var c = $('code').value.trim().toUpperCase().replace(/[^A-Z0-9]/g, ''); var m = $('codeMsg'); if (!/^[A-Z][0-9]{2}[A-Z]$/.test(c)) {
+        m.textContent = 'Mã gồm 1 chữ + 2 số + 1 chữ, ví dụ H07K (chữ cái đầu tên mẹ, ngày sinh, chữ cái đầu tên làng).';
+        m.className = 'codeMsg warn';
+        return;
+    } m.textContent = 'Đã lưu mã ' + c + '. Em chọn truyện để đọc.'; m.className = 'codeMsg ok'; code = c; try {
+        localStorage.setItem('sc-code', c);
+    }
+    catch (e) { } load(); $('code').value = c; shelf(); counts(); renderLog(); ev('mo-ma', ''); if (pending !== null) {
+        var k = pending;
+        pending = null;
+        location.hash = STORIES[k].id;
+        route();
+    } };
+    var lastAct = Date.now();
+    ['pointerdown', 'keydown'].forEach(function (e) { return document.addEventListener(e, function () { return lastAct = Date.now(); }); });
+    setInterval(function () { if (document.visibilityState === 'visible' && Date.now() - lastAct < 60000) {
+        S.sec[today()] = (S.sec[today()] || 0) + 5;
+        save();
+        if (S.sec[today()] % 60 === 0)
+            counts();
+    } }, 5000);
+    function counts() { $('cRead').textContent = Object.keys(S.read).length; $('cOk').textContent = S.events.filter(function (e) { return e.ok === 1; }).length; $('cFam').textContent = Object.keys(S.fam).length; $('cMin').textContent = Math.round(Object.values(S.sec).reduce(function (a, b) { return a + b; }, 0) / 60); }
+    $('hero').style.backgroundImage = 'url(' + IMG.s1 + ')';
+    function shelf() {
+        $('shelf').innerHTML = STORIES.map(function (st, i) {
+            var ok = hasBah(st), n = st.pages.length, r = Object.keys(S.read).filter(function (k) { return k.startsWith(st.id + ':'); }).length;
+            return "<button class=\"book\" data-i=\"".concat(i, "\"><img src=\"").concat(IMG[st.cover] || '', "\" alt=\"\" loading=\"lazy\"><span class=\"bd\"><span class=\"hint\">Truy\u1EC7n ").concat(st.no, " \u00B7 ").concat(n, " trang</span><h2>").concat(esc(st.title), "</h2><span class=\"tag ").concat(ok ? 'ok' : 'wait', "\">").concat(ok ? 'Đủ lời Bahnar' : 'Chờ lời Bahnar', "</span><span class=\"bar\"><i style=\"width:").concat(Math.round(r / n * 100), "%\"></i></span><span class=\"hint\">").concat(ok ? 'Đã đọc ' + r + ' / ' + n + ' trang' : 'Đọc lời Việt trước khi có lời Bahnar', "</span></span></button>");
+        }).join('');
+    }
+    $('shelf').onclick = function (e) { var b = e.target.closest('.book'); if (!b)
+        return; var id = STORIES[+b.dataset.i].id; if (location.hash === '#' + id)
+        route();
+    else
+        location.hash = id; };
+    var pending = null;
+    function needCode(i) { pending = i; history.replaceState(null, '', '#thu-vien'); showLib(); var m = $('codeMsg'); m.textContent = 'Em nhập mã của mình (1 chữ + 2 số + 1 chữ, giống mã trên phiếu khảo sát) rồi bấm “Lưu mã” để đọc truyện.'; m.className = 'codeMsg warn'; $('code').focus(); window.scrollTo(0, 0); }
+    function route() { var h = location.hash.slice(1); var i = STORIES.findIndex(function (s) { return s.id === h; }); if (i >= 0) {
+        if (!code) {
+            needCode(i);
+            return;
+        }
+        openStory(i);
+    }
+    else
+        showLib(); }
+    function showLib() { cur = null; $('story').hidden = true; $('lib').hidden = false; shelf(); counts(); renderLog(); }
+    $('back').onclick = function () { if (location.hash === '#thu-vien')
+        showLib();
+    else
+        location.hash = 'thu-vien'; };
+    window.addEventListener('hashchange', route);
+    function openStory(i) {
+        cur = STORIES[i];
+        $('lib').hidden = true;
+        $('story').hidden = false;
+        window.scrollTo(0, 0);
+        $('sTitle').textContent = 'Truyện ' + cur.no + '. ' + cur.title;
+        var ok = hasBah(cur);
+        $('sTag').textContent = ok ? 'Đủ lời Bahnar' : 'Chờ lời Bahnar';
+        $('sTag').className = 'tag ' + (ok ? 'ok' : 'wait');
+        $('pageSel').innerHTML = cur.pages.map(function (p, k) { return "<option value=\"".concat(k, "\">Trang ").concat(p.page, "</option>"); }).join('');
+        tab('read');
+        showPage();
+        if (ok) {
+            mNew();
+            oNew();
+            cNew();
+        }
+        renderWords();
+    }
+    function tab(t) {
+        document.querySelectorAll('nav button').forEach(function (x) { return x.setAttribute('aria-selected', x.dataset.t === t); });
+        var ok = hasBah(cur);
+        document.querySelectorAll('#story .panel').forEach(function (p) { return p.classList.toggle('on', p.id === 'p-' + ((t === 'read' || ok) ? t : 'none')); });
+    }
+    document.querySelectorAll('nav button').forEach(function (b) { return b.onclick = function () { tab(b.dataset.t); if (b.dataset.t === 'words')
+        renderWords(); }; });
+    var pos = function () { return S.pos[cur.id] || 0; };
+    var chapOf = function (i) { for (var k = i; k >= 0; k--)
+        if (cur.pages[k].chapter)
+            return k; return 0; };
+    var clean = function (t) { return t.replace(/^[“”"'.,:;!?…()]+|[“”".,:;!?…()]+$/g, ''); };
+    function wordsHtml(line, pg) { return line.split(/(\s+)/).map(function (t) { return /\S/.test(t) ? "<span class=\"w".concat(S.words.some(function (w) { return w.w === clean(t); }) ? ' mark' : '', "\" tabindex=\"0\" data-w=\"").concat(esc(clean(t)), "\" data-p=\"").concat(pg, "\">").concat(esc(t), "</span>") : t; }).join(''); }
+    function showPage() {
+        var i = pos(), p = cur.pages[i], ok = hasBah(cur);
+        $('pageSel').value = i;
+        $('pImg').src = IMG[p.img || cur.cover] || '';
+        $('imgNote').textContent = p.img ? 'Chạm vào chữ Bahnar em chưa biết để ghi vào sổ từ.' : 'Tranh tạm: nhóm sẽ vẽ tranh cho từng trang của truyện này.';
+        $('pChap').textContent = cur.pages[chapOf(i)].chapter || '';
+        $('pNo').textContent = 'Trang ' + p.page + ' / ' + cur.pages.length;
+        if (ok) {
+            $('pBah').innerHTML = p.bah.map(function (l) { return "<p class=\"btxt bah\">".concat(wordsHtml(l, p.page), "</p>"); }).join('') + (p.proverb ? "<p class=\"btxt bah\"><b>".concat(esc(p.proverb.bah), "</b></p>") : '');
+            $('pVi').className = 'vtxt';
+            $('pVi').hidden = !$('showVi').checked;
+            $('viWrap').hidden = false;
+            $('readBtns').hidden = false;
+            $('famCard').hidden = false;
+        }
+        else {
+            $('pBah').innerHTML = '<div class="notice">Lời Bahnar của trang này đang chờ cô giáo Ngữ văn viết và già làng duyệt.</div>';
+            $('pVi').className = 'vtxt main';
+            $('pVi').hidden = false;
+            $('viWrap').hidden = true;
+            $('readBtns').hidden = true;
+            $('famCard').hidden = true;
+        }
+        $('pVi').innerHTML = p.vi.map(function (l) { return "<p>".concat(esc(l), "</p>"); }).join('') + (p.proverb ? "<p><b>".concat(esc(p.proverb.vi), "</b></p>") : '');
+        $('readFb').textContent = S.read[cur.id + ':' + p.page] ? 'Em đã đọc trang này.' : '';
+        $('readFb').className = 'fb ok';
+        $('play').hidden = true;
+    }
+    $('showVi').onchange = function () { $('pVi').hidden = !$('showVi').checked; if ($('showVi').checked)
+        ev('xem-loi-viet', 'trang ' + cur.pages[pos()].page); };
+    var go = function (d) { var n = pos() + d; if (n >= 0 && n < cur.pages.length) {
+        S.pos[cur.id] = n;
+        save();
+        showPage();
+    } };
+    $('prev').onclick = function () { return go(-1); };
+    $('next').onclick = function () { return go(1); };
+    $('pageSel').onchange = function (e) { S.pos[cur.id] = +e.target.value; save(); showPage(); };
+    document.addEventListener('keydown', function (e) { if (!cur || !$('p-read').classList.contains('on') || /INPUT|SELECT/.test(document.activeElement.tagName))
+        return; if (e.key === 'ArrowLeft')
+        go(-1); if (e.key === 'ArrowRight')
+        go(1); });
+    $('doneRead').onclick = function () { var k = cur.id + ':' + cur.pages[pos()].page; if (!S.read[k]) {
+        S.read[k] = now();
+        ev('doc-trang', 'trang ' + cur.pages[pos()].page);
+    } $('readFb').textContent = 'Em đã đọc xong trang này.'; $('readFb').className = 'fb ok'; };
+    $('famBtn').onclick = function () { var key = cur.id + ':' + (cur.pages[chapOf(pos())].chapter || ''); if (!S.fam[key]) {
+        S.fam[key] = $('famWho').value;
+        ev('doc-gia-dinh', (cur.pages[chapOf(pos())].chapter || '') + ' – ' + $('famWho').value);
+    } $('readFb').textContent = 'Cảm ơn em đã đọc cho gia đình nghe.'; $('readFb').className = 'fb ok'; };
+    var mr = null, chunks = [], t0 = 0;
+    $('rec').onclick = function () { return __awaiter(_this, void 0, void 0, function () {
+        var st_1, e_1;
+        return __generator(this, function (_a) {
+            switch (_a.label) {
+                case 0:
+                    if (mr && mr.state === 'recording') {
+                        mr.stop();
+                        return [2];
+                    }
+                    _a.label = 1;
+                case 1:
+                    _a.trys.push([1, 3, , 4]);
+                    return [4, navigator.mediaDevices.getUserMedia({ audio: true })];
+                case 2:
+                    st_1 = _a.sent();
+                    mr = new MediaRecorder(st_1);
+                    chunks = [];
+                    t0 = Date.now();
+                    mr.ondataavailable = function (e) { return chunks.push(e.data); };
+                    mr.onstop = function () { st_1.getTracks().forEach(function (t) { return t.stop(); }); var a = $('play'); a.src = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType })); a.hidden = false; $('rec').textContent = 'Ghi âm giọng đọc'; $('rec').classList.remove('red'); ev('ghi-am', 'trang ' + cur.pages[pos()].page + ' – ' + Math.round((Date.now() - t0) / 1000) + ' giây'); $('readFb').textContent = 'Em nghe lại giọng mình, so với cách ông bà đọc nhé.'; $('readFb').className = 'fb ok'; };
+                    mr.start();
+                    $('rec').textContent = 'Dừng ghi âm';
+                    $('rec').classList.add('red');
+                    return [3, 4];
+                case 3:
+                    e_1 = _a.sent();
+                    $('readFb').textContent = 'Máy này chưa cho ghi âm. Em mở tệp ứng dụng bằng Chrome trên điện thoại hoặc máy phòng Tin.';
+                    $('readFb').className = 'fb no';
+                    return [3, 4];
+                case 4: return [2];
+            }
+        });
+    }); };
+    var curW = null;
+    $('pBah').addEventListener('click', function (e) { var s = e.target.closest('.w'); if (!s)
+        return; curW = { w: s.dataset.w, p: +s.dataset.p }; $('dW').textContent = curW.w; var ex = S.words.find(function (x) { return x.w === curW.w; }); $('dMean').value = ex ? ex.m : ''; $('dlg').classList.add('on'); $('dMean').focus(); });
+    $('pBah').addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.classList.contains('w'))
+        e.target.click(); });
+    $('dClose').onclick = function () { return $('dlg').classList.remove('on'); };
+    $('dSave').onclick = function () { var m = $('dMean').value.trim(); var ex = S.words.find(function (x) { return x.w === curW.w; }); if (ex)
+        ex.m = m;
+    else {
+        S.words.push({ w: curW.w, m: m, p: curW.p, s: cur.id, t: now() });
+        ev('ghi-tu', curW.w);
+    } save(); $('dlg').classList.remove('on'); showPage(); };
+    function renderWords() {
+        var ws = S.words.filter(function (w) { return (w.s || 't3') === cur.id; });
+        $('wBody').innerHTML = ws.length ? ws.map(function (w) { return "<tr><td class=\"bah\">".concat(esc(w.w), "</td><td><input data-w=\"").concat(esc(w.w), "\" value=\"").concat(esc(w.m), "\" aria-label=\"Ngh\u0129a\" style=\"width:100%\"></td><td class=\"num\">").concat(w.p, "</td></tr>"); }).join('') : '<tr><td colspan="3" class="hint">Chưa có chữ nào. Vào Đọc truyện và chạm vào chữ em chưa biết.</td></tr>';
+        $('chBody').innerHTML = (cur.chars || []).length ? cur.chars.map(function (c) { return "<tr><td class=\"bah\">".concat(esc(c.bah), "</td><td>").concat(esc(c.vi), "</td></tr>"); }).join('') : '<tr><td class="hint">Truyện này chưa có bảng nhân vật song ngữ.</td></tr>';
+    }
+    $('wBody').addEventListener('change', function (e) { var w = S.words.find(function (x) { return x.w === e.target.dataset.w; }); if (w) {
+        w.m = e.target.value.trim();
+        save();
+    } });
+    var mCur = null;
+    function mNew() {
+        mCur = pick(cur.pairs);
+        $('mQ').textContent = mCur.bah;
+        $('mFb').textContent = '';
+        $('mOpts').dataset.done = '0';
+        var opts = shuffle([mCur].concat(shuffle(cur.pairs.filter(function (p) { return p !== mCur && p.vi !== mCur.vi; })).slice(0, 3)));
+        $('mOpts').innerHTML = opts.map(function (o) { return "<button class=\"opt\" data-ok=\"".concat(o === mCur ? 1 : 0, "\">").concat(esc((o.spk ? o.spk + ': ' : '') + o.vi), "</button>"); }).join('');
+    }
+    $('mOpts').onclick = function (e) { var b = e.target.closest('.opt'); if (!b || $('mOpts').dataset.done === '1')
+        return; var ok = b.dataset.ok === '1'; b.classList.add(ok ? 'ok' : 'no'); $('mOpts').querySelector('[data-ok="1"]').classList.add('ok'); $('mOpts').dataset.done = '1'; $('mFb').textContent = ok ? 'Đúng rồi!' : 'Chưa đúng. Đọc lại câu và xem đáp án được tô xanh.'; $('mFb').className = 'fb ' + (ok ? 'ok' : 'no'); ev('ghep-loi', mCur.bah.slice(0, 40), ok); };
+    $('mNext').onclick = mNew;
+    var oCur = null, oAns = [], oPool = [];
+    function chunkify(s) { var w = s.replace(/[“”"]/g, '').trim().split(/\s+/); var n = Math.max(1, Math.ceil(w.length / 6)); var out = []; for (var i = 0; i < w.length; i += n)
+        out.push(w.slice(i, i + n).join(' ')); return out; }
+    function oNew() { oCur = pick(cur.pairs); oCur.ch = chunkify(oCur.bah); oAns = []; $('oVi').textContent = (oCur.spk ? oCur.spk + ': ' : '') + oCur.vi; $('oFb').textContent = ''; oPool = shuffle(oCur.ch.map(function (c) { return ({ c: c }); })); oDraw(); }
+    function oDraw() { $('oPool').innerHTML = oPool.map(function (x, k) { return "<button class=\"chip\" data-k=\"".concat(k, "\">").concat(esc(x.c), "</button>"); }).join(''); $('oAns').innerHTML = oAns.map(function (x) { return "<span class=\"chip\">".concat(esc(x.c), "</span>"); }).join(''); }
+    $('oPool').onclick = function (e) { var b = e.target.closest('.chip'); if (!b)
+        return; oAns.push(oPool.splice(+b.dataset.k, 1)[0]); oDraw(); };
+    $('oUndo').onclick = function () { if (oAns.length) {
+        oPool.push(oAns.pop());
+        oDraw();
+    } };
+    $('oCheck').onclick = function () { if (oPool.length) {
+        $('oFb').textContent = 'Em xếp hết các cụm rồi hãy kiểm tra.';
+        $('oFb').className = 'fb no';
+        return;
+    } var ok = oAns.map(function (x) { return x.c; }).join(' ') === oCur.ch.join(' '); $('oFb').textContent = ok ? 'Đúng thứ tự!' : 'Chưa đúng. Câu đúng là: ' + oCur.ch.join(' '); $('oFb').className = 'fb ' + (ok ? 'ok' : 'no'); ev('xep-cau', oCur.bah.slice(0, 40), ok); };
+    $('oNext').onclick = oNew;
+    var re = function (t) { return new RegExp('(^|[\\s"“(])(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?=$|[\\s,.;:!?"”)])', 'i'); };
+    var cCur = null;
+    function cNew() {
+        var lines = cur.pairs.map(function (p) { return ({ bah: p.bah, vi: (p.spk ? p.spk + ': ' : '') + p.vi }); }).concat(cur.pages.flatMap(function (p) { return p.bah.map(function (b) { return ({ bah: b, vi: p.vi.join(' '), pg: p.page }); }); }));
+        var cl = lines.map(function (l) { return ({ l: l, ts: TARGETS.filter(function (t) { return re(t).test(l.bah); }) }); }).filter(function (x) { return x.ts.length; });
+        if (!cl.length) {
+            $('cQ').textContent = 'Truyện này chưa đủ câu để luyện điền chữ.';
+            $('cOpts').innerHTML = '';
+            return;
+        }
+        var x = pick(cl), t = pick(x.ts), m = x.l.bah.match(re(t));
+        cCur = { ans: m[2] };
+        $('cQ').textContent = x.l.bah.replace(re(t), '$1 ______ ');
+        $('cHint').textContent = (x.l.pg ? 'Trang ' + x.l.pg + '. ' : '') + 'Nghĩa: ' + x.l.vi;
+        $('cFb').textContent = '';
+        $('cOpts').dataset.done = '0';
+        var opts = shuffle([t].concat(shuffle(TARGETS.filter(function (y) { return y.toLowerCase() !== t.toLowerCase(); })).slice(0, 3)));
+        $('cOpts').innerHTML = opts.map(function (o) { return "<button class=\"opt bah\" data-ok=\"".concat(o === t ? 1 : 0, "\">").concat(esc(o), "</button>"); }).join('');
+    }
+    $('cOpts').onclick = function (e) { var b = e.target.closest('.opt'); if (!b || $('cOpts').dataset.done === '1')
+        return; var ok = b.dataset.ok === '1'; b.classList.add(ok ? 'ok' : 'no'); $('cOpts').querySelector('[data-ok="1"]').classList.add('ok'); $('cOpts').dataset.done = '1'; $('cFb').textContent = ok ? 'Đúng rồi!' : 'Chưa đúng. Chữ đúng được tô xanh.'; $('cFb').className = 'fb ' + (ok ? 'ok' : 'no'); ev('dien-chu', cCur.ans, ok); };
+    $('cNext').onclick = cNew;
+    function days() {
+        var m = {};
+        var add = function (d) { return m[d] = m[d] || { min: 0, read: 0, ok: 0, tot: 0, rec: 0, fam: 0 }; };
+        Object.entries(S.sec).forEach(function (_a) {
+            var _b = __read(_a, 2), d = _b[0], s = _b[1];
+            add(d);
+            m[d].min = Math.round(s / 60);
+        });
+        S.events.forEach(function (e) { add(e.d); var r = m[e.d]; if (e.type === 'doc-trang')
+            r.read++; if (e.ok !== '')
+            r.tot++; if (e.ok === 1)
+            r.ok++; if (e.type === 'ghi-am')
+            r.rec++; if (e.type === 'doc-gia-dinh')
+            r.fam++; });
+        return Object.entries(m).sort(function (a, b) { return b[0].localeCompare(a[0]); });
+    }
+    function renderLog() { var ds = days(); $('dayBody').innerHTML = ds.length ? ds.map(function (_a) {
+        var _b = __read(_a, 2), d = _b[0], r = _b[1];
+        return "<tr><td>".concat(d, "</td><td class=\"num\">").concat(r.min, "</td><td class=\"num\">").concat(r.read, "</td><td class=\"num\">").concat(r.ok, " / ").concat(r.tot, "</td><td class=\"num\">").concat(r.rec, "</td><td class=\"num\">").concat(r.fam, "</td></tr>");
+    }).join('') : '<tr><td colspan="6" class="hint">Chưa có buổi luyện nào.</td></tr>'; }
+    function csv() {
+        var q = function (v) { return '"' + String(v).replace(/"/g, '""') + '"'; };
+        var rows = [['ma', 'ngay', 'phut', 'trang_doc', 'dung', 'so_cau', 'ghi_am', 'doc_gia_dinh']].concat(days().map(function (_a) {
+            var _b = __read(_a, 2), d = _b[0], r = _b[1];
+            return [code || '', d, r.min, r.read, r.ok, r.tot, r.rec, r.fam];
+        }));
+        var evs = [['ma', 'thoi_gian', 'truyen', 'hoat_dong', 'chi_tiet', 'dung']].concat(S.events.map(function (e) { return [code || '', e.t, e.s || '', e.type, e.detail, e.ok]; }));
+        return rows.map(function (r) { return r.map(q).join(','); }).join('\n') + '\n\n' + evs.map(function (r) { return r.map(q).join(','); }).join('\n');
+    }
+    $('copyLog').onclick = function () { return __awaiter(_this, void 0, void 0, function () { var e_2; return __generator(this, function (_a) {
+        switch (_a.label) {
+            case 0:
+                if (!code) {
+                    $('logFb').textContent = 'Em nhập và lưu mã trước khi sao chép.';
+                    $('logFb').className = 'fb no';
+                    return [2];
+                }
+                _a.label = 1;
+            case 1:
+                _a.trys.push([1, 3, , 4]);
+                return [4, navigator.clipboard.writeText(csv())];
+            case 2:
+                _a.sent();
+                $('logFb').textContent = 'Đã sao chép. Em dán vào câu E14 của phiếu lần 3.';
+                $('logFb').className = 'fb ok';
+                return [3, 4];
+            case 3:
+                e_2 = _a.sent();
+                $('logFb').textContent = 'Máy chưa cho sao chép tự động. Em dùng nút Tải tệp CSV.';
+                $('logFb').className = 'fb no';
+                return [3, 4];
+            case 4: return [2];
+        }
+    }); }); };
+    $('dlLog').onclick = function () { try {
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob(['﻿' + csv()], { type: 'text/csv' }));
+        a.download = 'nhatky_' + (code || 'chuacoma') + '_' + today() + '.csv';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+    }
+    catch (e) { } };
+    route();
+})();
 </script>
-<div id="verTag" style="text-align:center;font:12px system-ui,sans-serif;color:#8a8a7a;padding:10px 0 80px">Phiên bản 2026-12-08c · <a href="?lammoi=1" style="color:#2f4f3a">Làm mới app</a></div>
+<div id="verTag" style="text-align:center;font:12px system-ui,sans-serif;color:#8a8a7a;padding:10px 0 80px">Phiên bản 2026-12-08d · <a href="?lammoi=1" style="color:#2f4f3a">Làm mới app</a></div>
 <div id="errBox" hidden style="position:fixed;top:0;left:0;right:0;z-index:1000;background:#8a2a00;color:#fff;padding:10px 12px;font:14px system-ui,sans-serif"></div>
 <script>
 window.addEventListener('error',function(e){var b=document.getElementById('errBox');b.hidden=false;b.textContent='App gặp lỗi: '+(e.message||'không rõ')+' — chụp màn hình này gửi cô giáo.';});
@@ -300,7 +595,7 @@ window.addEventListener('error',function(e){var b=document.getElementById('errBo
 <script>
 (function(){
  if(!/^https?:/.test(location.protocol))return;
- if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=2026-12-08c').catch(function(){});}
+ if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js?v=2026-12-08d').catch(function(){});}
  var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
  if(standalone)return;
  var bar=document.getElementById('installBar'),go=document.getElementById('installGo'),txt=document.getElementById('installTxt'),ev=null;
